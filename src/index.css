@@ -1,0 +1,171 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Notion-style system: white page, warm-gray text, hairline borders, small radii, subtle hovers. */
+@theme {
+  --color-bg: #ffffff;
+  --color-surface: #ffffff;
+  --color-surface-2: #f7f7f5;
+  --color-sidebar: #fbfbfa;
+  --color-primary: #2383e2;
+  --color-primary-strong: #0b6bcb;
+  --color-secondary: #efefed;
+  --color-accent: #dfab01;
+  --color-ink: #37352f;
+  --color-muted: #787774;
+  --color-line: #e9e9e7;
+  --color-correct: #448361;
+  --color-correct-bg: #edf3ec;
+  --color-incorrect: #d44c47;
+  --color-incorrect-bg: #fdebec;
+  --color-highlight: #fbf3db;
+  --color-on-primary: #ffffff;
+
+  /* Notion "Mono" page font; Thai and Chinese fall back to matching sans faces */
+  --font-sans: 'IBM Plex Mono', 'IBM Plex Sans Thai', 'Noto Sans SC', ui-monospace, Menlo, monospace;
+  --font-display: 'IBM Plex Mono', 'IBM Plex Sans Thai', ui-monospace, Menlo, monospace;
+  --color-toggle: #e7f3f8;
+  --color-callout: #eef1ee;
+
+  /* Notion pastel palette (text / background) */
+  --color-n-rose: #a2584a;
+  --color-n-rose-bg: #f8ece8;
+  --color-n-yellow: #a6750b;
+  --color-n-yellow-bg: #fbf3db;
+  --color-n-orange: #c2620f;
+  --color-n-orange-bg: #faebdd;
+  --color-n-green: #448361;
+  --color-n-green-bg: #edf3ec;
+  --color-n-blue: #337ea9;
+  --color-n-blue-bg: #e7f3f8;
+  --color-n-pink: #b23f7c;
+  --color-n-pink-bg: #faeef4;
+  --color-n-purple: #8559a8;
+  --color-n-purple-bg: #f4eff9;
+  --color-n-red: #d44c47;
+  --color-n-red-bg: #fdebec;
+  --color-n-gray: #6f6e69;
+  --color-n-gray-bg: #f1f1ef;
+  --font-han: 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', sans-serif;
+  --font-thai: 'IBM Plex Sans Thai', 'Thonburi', ui-sans-serif, sans-serif;
+}
+
+@layer base {
+  .dark {
+    --color-bg: #191919;
+    --color-surface: #191919;
+    --color-surface-2: #252525;
+    --color-sidebar: #202020;
+    --color-secondary: #2c2c2c;
+    --color-ink: #e6e6e5;
+    --color-muted: #9b9b9b;
+    --color-line: #2f2f2f;
+    --color-correct: #6ec48f;
+    --color-correct-bg: #1f2b23;
+    --color-incorrect: #ef7a72;
+    --color-incorrect-bg: #33211f;
+    --color-highlight: #3b331c;
+    --color-toggle: #1d2c38;
+    --color-callout: #232a24;
+    --color-n-rose: #d39b8a;
+    --color-n-rose-bg: #372a26;
+    --color-n-yellow: #d6ad4f;
+    --color-n-yellow-bg: #3a3320;
+    --color-n-orange: #e08a45;
+    --color-n-orange-bg: #3a2a1e;
+    --color-n-green: #5fb385;
+    --color-n-green-bg: #22302a;
+    --color-n-blue: #5e9fd6;
+    --color-n-blue-bg: #1f2d38;
+    --color-n-pink: #d66aa3;
+    --color-n-pink-bg: #382330;
+    --color-n-purple: #a983cf;
+    --color-n-purple-bg: #2d2538;
+    --color-n-red: #e46c66;
+    --color-n-red-bg: #3a2423;
+    --color-n-gray: #a3a29e;
+    --color-n-gray-bg: #2c2c2b;
+  }
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    background: var(--color-bg);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -webkit-tap-highlight-color: transparent;
+  }
+  button {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 2px solid color-mix(in srgb, var(--color-primary) 60%, transparent);
+    outline-offset: 1px;
+  }
+  ::selection {
+    background: color-mix(in srgb, var(--color-primary) 25%, transparent);
+  }
+}
+
+@utility card {
+  @apply rounded-md border border-line bg-surface;
+}
+@utility callout {
+  @apply flex gap-3 rounded-md bg-surface-2 px-4 py-3.5;
+}
+/* section heading highlighted like Notion "📌 Quick Links" */
+@utility heading-chip {
+  @apply inline-flex items-center gap-2 rounded px-2 py-0.5 text-[15px] font-semibold;
+}
+@utility tag {
+  @apply inline-flex items-center gap-1 rounded px-1.5 py-px text-xs whitespace-nowrap;
+}
+@utility quote {
+  @apply border-l-[3px] border-ink pl-4;
+}
+@utility toggle-block {
+  @apply rounded-md bg-toggle px-3 py-2;
+}
+@utility page-link {
+  @apply inline-flex items-center gap-2 rounded-md px-1 py-1 text-[15px] hover:bg-secondary;
+}
+@utility display {
+  font-family: var(--font-display);
+  @apply font-bold tracking-tight;
+}
+@utility btn {
+  @apply inline-flex items-center justify-center gap-1.5 rounded-md px-3 py-1.5 text-sm font-medium transition-colors disabled:cursor-not-allowed disabled:opacity-40;
+}
+@utility btn-primary {
+  @apply btn bg-primary text-on-primary hover:bg-primary-strong;
+}
+@utility btn-ghost {
+  @apply btn border border-line bg-surface text-ink hover:bg-secondary;
+}
+@utility btn-soft {
+  @apply btn text-muted hover:bg-secondary hover:text-ink;
+}
+@utility btn-danger {
+  @apply btn bg-incorrect text-white hover:brightness-95;
+}
+@utility icon-btn {
+  @apply inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-md text-muted transition-colors hover:bg-secondary hover:text-ink;
+}
+@utility chip {
+  @apply inline-flex items-center gap-1 rounded px-1.5 py-px text-xs bg-secondary text-ink;
+}
+@utility input {
+  @apply w-full rounded-md border border-line bg-surface px-3 py-1.5 text-sm text-ink placeholder:text-muted focus:border-primary focus:outline-none;
+}
+@utility dash {
+  @apply block h-px w-full bg-line;
+}
+@utility han {
+  font-family: var(--font-han);
+}
+/* Thai stays in the sans face (mono Thai is hard to read) */
+@utility thai {
+  font-family: 'IBM Plex Mono', var(--font-thai);
+}

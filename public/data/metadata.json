@@ -1,0 +1,21 @@
+{
+ "schemaVersion": 1,
+ "generatedAt": "2026-11-29T08:50:24+00:00",
+ "totalVocabulary": 2163,
+ "overlap": 204,
+ "sources": {
+  "HSK5": {
+   "file": "HSK 5 生词.pdf",
+   "entries": 1300,
+   "uniqueHeadwords": 1300
+  },
+  "BAND5": {
+   "file": "vocabulary_band5.pdf",
+   "entries": 1071,
+   "uniqueHeadwords": 1067
+  }
+ },
+ "supplementaryAdded": 863,
+ "polyphonicWords": 2,
+ "generatedThaiWords": 864
+}

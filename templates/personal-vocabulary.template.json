@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "YYYY-MM-DD",
+  "vocabulary": [
+    {
+      "hanzi": "例子",
+      "pinyin": "lìzi",
+      "quiz_th": "ตัวอย่าง",
+      "meaning_th": ["ตัวอย่าง"],
+      "meaning_en": ["example"],
+      "part_of_speech": ["noun"],
+      "examples": [{ "chinese": "请举一个例子。", "pinyin": "Qǐng jǔ yí gè lìzi.", "thai": "กรุณายกตัวอย่างหนึ่งตัวอย่าง" }]
+    }
+  ],
+  "confusionGroups": [
+    {
+      "id": "personal-002",
+      "words": ["居然", "竟然"],
+      "reason": "Asked ChatGPT to compare",
+      "priority": 10,
+      "source": "ChatGPT",
+      "explanation_th": {
+        "居然": "ไม่คาดคิด มักใช้ในภาษาพูด",
+        "竟然": "ไม่คาดคิด น้ำเสียงหนักกว่า ใช้ได้ทั้งพูดและเขียน"
+      }
+    }
+  ]
+}

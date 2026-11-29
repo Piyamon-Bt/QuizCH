@@ -1,0 +1,3662 @@
+{
+  "schemaVersion": 1,
+  "words": [
+    {
+      "id": "aux-一直",
+      "hanzi": "一直",
+      "pinyin": "yīzhí",
+      "quiz_th": "ตลอด, ตรงไป",
+      "meaning_th": [
+        "ตลอดมา ต่อเนื่อง",
+        "ตรงไปข้างหน้า"
+      ],
+      "meaning_en": [
+        "always",
+        " continuously",
+        "straight (ahead)"
+      ],
+      "part_of_speech": [
+        "adverb"
+      ]
+    },
+    {
+      "id": "aux-不一定",
+      "hanzi": "不一定",
+      "pinyin": "bùyīdìng",
+      "quiz_th": "ไม่แน่",
+      "meaning_th": [
+        "ไม่แน่นอน",
+        "ไม่จำเป็นต้องเป็นเช่นนั้นเสมอไป"
+      ],
+      "meaning_en": [
+        "not necessarily",
+        "not certain"
+      ],
+      "part_of_speech": [
+        "adverb"
+      ]
+    },
+    {
+      "id": "aux-不得不",
+      "hanzi": "不得不",
+      "pinyin": "bùdébù",
+      "quiz_th": "จำต้อง",
+      "meaning_th": [
+        "จำเป็นต้อง (ถูกบีบบังคับ)"
+      ],
+      "meaning_en": [
+        "have no choice but to",
+        "cannot but"
+      ],
+      "part_of_speech": [
+        "adverb"
+      ]
+    },
+    {
+      "id": "aux-不必",
+      "hanzi": "不必",
+      "pinyin": "búbì",
+      "quiz_th": "ไม่จำเป็น",
+      "meaning_th": [
+        "ไม่จำเป็นต้อง"
+      ],
+      "meaning_en": [
+        "need not",
+        "not necessary"
+      ],
+      "part_of_speech": [
+        "adverb"
+      ]
+    },
+    {
+      "id": "aux-不管",
+      "hanzi": "不管",
+      "pinyin": "bùguǎn",
+      "quiz_th": "ไม่ว่า",
+      "meaning_th": [
+        "ไม่ว่า (จะ…ก็ตาม)"
+      ],
+      "meaning_en": [
+        "no matter (what, how)",
+        "regardless of"
+      ],
+      "part_of_speech": [
+        "conjunction"
+      ]
+    },
+    {
+      "id": "aux-严格",
+      "hanzi": "严格",
+      "pinyin": "yángé",
+      "quiz_th": "เข้มงวด",
+      "meaning_th": [
+        "เข้มงวด",
+        "อย่างเคร่งครัด"
+      ],
+      "meaning_en": [
+        "strict",
+        "rigorous"
+      ],
+      "part_of_speech": [
+        "adjective"
+      ]
+    },
+    {
+      "id": "aux-主要",
+      "hanzi": "主要",
+      "pinyin": "zhǔyào",
+      "quiz_th": "หลัก",
+      "meaning_th": [
+        "หลัก",
+        "สำคัญที่สุด"
+      ],
+      "meaning_en": [
+        "main",
+        "principal",
+        "major"
+      ],
+      "part_of_speech": [
+        "adjective"
+      ]
+    },
+    {
+      "id": "aux-举办",
+      "hanzi": "举办",
+      "pinyin": "jǔbàn",
+      "quiz_th": "จัด (งาน)",
+      "meaning_th": [
+        "จัด (งาน กิจกรรม นิทรรศการ)"
+      ],
+      "meaning_en": [
+        "to hold (an event)",
+        "to host"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-举行",
+      "hanzi": "举行",
+      "pinyin": "jǔxíng",
+      "quiz_th": "จัดขึ้น",
+      "meaning_th": [
+        "จัดขึ้น (พิธี การแข่งขัน การประชุม)"
+      ],
+      "meaning_en": [
+        "to hold (a ceremony, meeting, match)"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-也许",
+      "hanzi": "也许",
+      "pinyin": "yěxǔ",
+      "quiz_th": "บางที",
+      "meaning_th": [
+        "บางที",
+        "อาจจะ"
+      ],
+      "meaning_en": [
+        "perhaps",
+        "maybe"
+      ],
+      "part_of_speech": [
+        "adverb"
+      ]
+    },
+    {
+      "id": "aux-习惯",
+      "hanzi": "习惯",
+      "pinyin": "xíguàn",
+      "quiz_th": "ความเคยชิน",
+      "meaning_th": [
+        "ความเคยชิน นิสัย",
+        "เคยชินกับ"
+      ],
+      "meaning_en": [
+        "habit",
+        "to be used to"
+      ],
+      "part_of_speech": [
+        "noun",
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-了解",
+      "hanzi": "了解",
+      "pinyin": "liǎojiě",
+      "quiz_th": "รู้จัก, เข้าใจ",
+      "meaning_th": [
+        "รู้จัก รู้ข้อมูล",
+        "ทำความเข้าใจ"
+      ],
+      "meaning_en": [
+        "to understand",
+        "to know about",
+        "to find out"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-事业",
+      "hanzi": "事业",
+      "pinyin": "shìyè",
+      "quiz_th": "อาชีพการงาน",
+      "meaning_th": [
+        "อาชีพการงาน",
+        "กิจการ"
+      ],
+      "meaning_en": [
+        "career",
+        "undertaking",
+        "cause"
+      ],
+      "part_of_speech": [
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-于是",
+      "hanzi": "于是",
+      "pinyin": "yúshì",
+      "quiz_th": "แล้วจึง",
+      "meaning_th": [
+        "แล้วจึง",
+        "ดังนั้นจึง"
+      ],
+      "meaning_en": [
+        "thereupon",
+        "as a result",
+        "so"
+      ],
+      "part_of_speech": [
+        "conjunction"
+      ]
+    },
+    {
+      "id": "aux-互相",
+      "hanzi": "互相",
+      "pinyin": "hùxiāng",
+      "quiz_th": "ซึ่งกันและกัน",
+      "meaning_th": [
+        "ซึ่งกันและกัน"
+      ],
+      "meaning_en": [
+        "each other",
+        "mutually"
+      ],
+      "part_of_speech": [
+        "adverb"
+      ]
+    },
+    {
+      "id": "aux-交流",
+      "hanzi": "交流",
+      "pinyin": "jiāoliú",
+      "quiz_th": "แลกเปลี่ยน",
+      "meaning_th": [
+        "แลกเปลี่ยน (ความคิด วัฒนธรรม)",
+        "สื่อสารพูดคุย"
+      ],
+      "meaning_en": [
+        "to exchange",
+        "to communicate"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-亲戚",
+      "hanzi": "亲戚",
+      "pinyin": "qīnqi",
+      "quiz_th": "ญาติ",
+      "meaning_th": [
+        "ญาติพี่น้อง"
+      ],
+      "meaning_en": [
+        "relative",
+        "relation (by blood or marriage)"
+      ],
+      "part_of_speech": [
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-仍然",
+      "hanzi": "仍然",
+      "pinyin": "réngrán",
+      "quiz_th": "ยังคง",
+      "meaning_th": [
+        "ยังคง",
+        "ยังคงเหมือนเดิม"
+      ],
+      "meaning_en": [
+        "still",
+        "yet"
+      ],
+      "part_of_speech": [
+        "adverb"
+      ]
+    },
+    {
+      "id": "aux-以免",
+      "hanzi": "以免",
+      "pinyin": "yǐmiǎn",
+      "quiz_th": "เพื่อไม่ให้",
+      "meaning_th": [
+        "เพื่อหลีกเลี่ยง",
+        "เพื่อไม่ให้"
+      ],
+      "meaning_en": [
+        "in order to avoid",
+        "so as not to"
+      ],
+      "part_of_speech": [
+        "conjunction"
+      ]
+    },
+    {
+      "id": "aux-以后",
+      "hanzi": "以后",
+      "pinyin": "yǐhòu",
+      "quiz_th": "หลังจาก",
+      "meaning_th": [
+        "หลังจากนั้น",
+        "ในอนาคต"
+      ],
+      "meaning_en": [
+        "after",
+        "afterwards",
+        "later"
+      ],
+      "part_of_speech": [
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-以外",
+      "hanzi": "以外",
+      "pinyin": "yǐwài",
+      "quiz_th": "นอกจาก",
+      "meaning_th": [
+        "นอกเหนือจาก",
+        "ด้านนอก"
+      ],
+      "meaning_en": [
+        "apart from",
+        "other than",
+        "beyond"
+      ],
+      "part_of_speech": [
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-件",
+      "hanzi": "件",
+      "pinyin": "jiàn",
+      "quiz_th": "ชิ้น, เรื่อง",
+      "meaning_th": [
+        "ลักษณนามของเสื้อผ้า สิ่งของ เรื่องราว"
+      ],
+      "meaning_en": [
+        "measure word for items, clothes, matters"
+      ],
+      "part_of_speech": [
+        "measure word"
+      ]
+    },
+    {
+      "id": "aux-任务",
+      "hanzi": "任务",
+      "pinyin": "rènwu",
+      "quiz_th": "ภารกิจ",
+      "meaning_th": [
+        "ภารกิจ",
+        "งานที่ได้รับมอบหมาย"
+      ],
+      "meaning_en": [
+        "task",
+        "mission",
+        "assignment"
+      ],
+      "part_of_speech": [
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-优点",
+      "hanzi": "优点",
+      "pinyin": "yōudiǎn",
+      "quiz_th": "ข้อดี",
+      "meaning_th": [
+        "ข้อดี",
+        "จุดเด่น"
+      ],
+      "meaning_en": [
+        "merit",
+        "strong point",
+        "advantage"
+      ],
+      "part_of_speech": [
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-作用",
+      "hanzi": "作用",
+      "pinyin": "zuòyòng",
+      "quiz_th": "บทบาท, ผล",
+      "meaning_th": [
+        "บทบาท",
+        "ผลกระทบ",
+        "หน้าที่"
+      ],
+      "meaning_en": [
+        "function",
+        "effect",
+        "role"
+      ],
+      "part_of_speech": [
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-使用",
+      "hanzi": "使用",
+      "pinyin": "shǐyòng",
+      "quiz_th": "ใช้",
+      "meaning_th": [
+        "ใช้ (เครื่องมือ สิ่งของ)"
+      ],
+      "meaning_en": [
+        "to use",
+        "to employ"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-依赖",
+      "hanzi": "依赖",
+      "pinyin": "yīlài",
+      "quiz_th": "พึ่งพา",
+      "meaning_th": [
+        "พึ่งพา",
+        "ขึ้นอยู่กับ"
+      ],
+      "meaning_en": [
+        "to depend on",
+        "to rely on"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-保护",
+      "hanzi": "保护",
+      "pinyin": "bǎohù",
+      "quiz_th": "ปกป้อง",
+      "meaning_th": [
+        "ปกป้อง คุ้มครอง"
+      ],
+      "meaning_en": [
+        "to protect",
+        "to safeguard"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-做",
+      "hanzi": "做",
+      "pinyin": "zuò",
+      "quiz_th": "ทำ",
+      "meaning_th": [
+        "ทำ",
+        "สร้าง"
+      ],
+      "meaning_en": [
+        "to do",
+        "to make"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-停止",
+      "hanzi": "停止",
+      "pinyin": "tíngzhǐ",
+      "quiz_th": "หยุด",
+      "meaning_th": [
+        "หยุด",
+        "ยุติ"
+      ],
+      "meaning_en": [
+        "to stop",
+        "to cease"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-允许",
+      "hanzi": "允许",
+      "pinyin": "yǔnxǔ",
+      "quiz_th": "อนุญาต",
+      "meaning_th": [
+        "อนุญาต",
+        "ยินยอม"
+      ],
+      "meaning_en": [
+        "to permit",
+        "to allow"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-公园",
+      "hanzi": "公园",
+      "pinyin": "gōngyuán",
+      "quiz_th": "สวนสาธารณะ",
+      "meaning_th": [
+        "สวนสาธารณะ"
+      ],
+      "meaning_en": [
+        "park"
+      ],
+      "part_of_speech": [
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-关于",
+      "hanzi": "关于",
+      "pinyin": "guānyú",
+      "quiz_th": "เกี่ยวกับ",
+      "meaning_th": [
+        "เกี่ยวกับ"
+      ],
+      "meaning_en": [
+        "about",
+        "concerning",
+        "regarding"
+      ],
+      "part_of_speech": [
+        "preposition"
+      ]
+    },
+    {
+      "id": "aux-其他",
+      "hanzi": "其他",
+      "pinyin": "qítā",
+      "quiz_th": "อื่น ๆ",
+      "meaning_th": [
+        "อื่น ๆ",
+        "ที่เหลือ"
+      ],
+      "meaning_en": [
+        "other",
+        "else"
+      ],
+      "part_of_speech": [
+        "pronoun"
+      ]
+    },
+    {
+      "id": "aux-具有",
+      "hanzi": "具有",
+      "pinyin": "jùyǒu",
+      "quiz_th": "มี (นามธรรม)",
+      "meaning_th": [
+        "มี (คุณลักษณะ ความหมาย)"
+      ],
+      "meaning_en": [
+        "to have",
+        "to possess (a quality)"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-养成",
+      "hanzi": "养成",
+      "pinyin": "yǎngchéng",
+      "quiz_th": "สร้างนิสัย",
+      "meaning_th": [
+        "ปลูกฝังจนเป็นนิสัย"
+      ],
+      "meaning_en": [
+        "to form (a habit)",
+        "to cultivate"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-况且",
+      "hanzi": "况且",
+      "pinyin": "kuàngqiě",
+      "quiz_th": "อีกทั้ง",
+      "meaning_th": [
+        "อีกทั้ง",
+        "ยิ่งไปกว่านั้น"
+      ],
+      "meaning_en": [
+        "moreover",
+        "besides"
+      ],
+      "part_of_speech": [
+        "conjunction"
+      ]
+    },
+    {
+      "id": "aux-冷静",
+      "hanzi": "冷静",
+      "pinyin": "lěngjìng",
+      "quiz_th": "ใจเย็น",
+      "meaning_th": [
+        "ใจเย็น มีสติ"
+      ],
+      "meaning_en": [
+        "calm",
+        "sober",
+        "composed"
+      ],
+      "part_of_speech": [
+        "adjective"
+      ]
+    },
+    {
+      "id": "aux-准时",
+      "hanzi": "准时",
+      "pinyin": "zhǔnshí",
+      "quiz_th": "ตรงเวลา",
+      "meaning_th": [
+        "ตรงเวลา"
+      ],
+      "meaning_en": [
+        "punctual",
+        "on time"
+      ],
+      "part_of_speech": [
+        "adjective"
+      ]
+    },
+    {
+      "id": "aux-准确",
+      "hanzi": "准确",
+      "pinyin": "zhǔnquè",
+      "quiz_th": "แม่นยำ",
+      "meaning_th": [
+        "แม่นยำ ถูกต้อง"
+      ],
+      "meaning_en": [
+        "accurate",
+        "exact"
+      ],
+      "part_of_speech": [
+        "adjective"
+      ]
+    },
+    {
+      "id": "aux-减少",
+      "hanzi": "减少",
+      "pinyin": "jiǎnshǎo",
+      "quiz_th": "ลดลง",
+      "meaning_th": [
+        "ลด (จำนวน)",
+        "น้อยลง"
+      ],
+      "meaning_en": [
+        "to reduce",
+        "to decrease"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-几乎",
+      "hanzi": "几乎",
+      "pinyin": "jīhū",
+      "quiz_th": "เกือบ",
+      "meaning_th": [
+        "เกือบ",
+        "แทบจะ"
+      ],
+      "meaning_en": [
+        "almost",
+        "nearly"
+      ],
+      "part_of_speech": [
+        "adverb"
+      ]
+    },
+    {
+      "id": "aux-到底",
+      "hanzi": "到底",
+      "pinyin": "dàodǐ",
+      "quiz_th": "ตกลงแล้ว",
+      "meaning_th": [
+        "ตกลงแล้ว (ในคำถาม)",
+        "ในที่สุด",
+        "อย่างไรเสีย"
+      ],
+      "meaning_en": [
+        "after all",
+        "in the end",
+        "(in questions) on earth"
+      ],
+      "part_of_speech": [
+        "adverb"
+      ]
+    },
+    {
+      "id": "aux-制订",
+      "hanzi": "制订",
+      "pinyin": "zhìdìng",
+      "quiz_th": "ร่าง (แผน)",
+      "meaning_th": [
+        "ร่าง จัดทำ (แผน โครงการ)"
+      ],
+      "meaning_en": [
+        "to draw up",
+        "to formulate (a plan)"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-加入",
+      "hanzi": "加入",
+      "pinyin": "jiārù",
+      "quiz_th": "เข้าร่วม",
+      "meaning_th": [
+        "เข้าร่วม",
+        "ใส่เพิ่ม"
+      ],
+      "meaning_en": [
+        "to join",
+        "to add"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-加强",
+      "hanzi": "加强",
+      "pinyin": "jiāqiáng",
+      "quiz_th": "เสริมสร้าง",
+      "meaning_th": [
+        "เสริมสร้างให้แข็งแรงขึ้น",
+        "เพิ่มความเข้มข้น"
+      ],
+      "meaning_en": [
+        "to strengthen",
+        "to reinforce"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-区别",
+      "hanzi": "区别",
+      "pinyin": "qūbié",
+      "quiz_th": "ความแตกต่าง",
+      "meaning_th": [
+        "ความแตกต่าง",
+        "แยกแยะ"
+      ],
+      "meaning_en": [
+        "difference",
+        "to distinguish"
+      ],
+      "part_of_speech": [
+        "noun",
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-千万",
+      "hanzi": "千万",
+      "pinyin": "qiānwàn",
+      "quiz_th": "ต้อง…ให้ได้",
+      "meaning_th": [
+        "ต้อง…ให้ได้ (ใช้ย้ำเตือน)",
+        "สิบล้าน"
+      ],
+      "meaning_en": [
+        "must",
+        "be sure to",
+        "ten million"
+      ],
+      "part_of_speech": [
+        "adverb"
+      ]
+    },
+    {
+      "id": "aux-印象",
+      "hanzi": "印象",
+      "pinyin": "yìnxiàng",
+      "quiz_th": "ความประทับใจ",
+      "meaning_th": [
+        "ความประทับใจ",
+        "ภาพในความทรงจำ"
+      ],
+      "meaning_en": [
+        "impression"
+      ],
+      "part_of_speech": [
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-危险",
+      "hanzi": "危险",
+      "pinyin": "wēixiǎn",
+      "quiz_th": "อันตราย",
+      "meaning_th": [
+        "อันตราย"
+      ],
+      "meaning_en": [
+        "dangerous",
+        "danger"
+      ],
+      "part_of_speech": [
+        "adjective",
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-却",
+      "hanzi": "却",
+      "pinyin": "què",
+      "quiz_th": "แต่",
+      "meaning_th": [
+        "แต่",
+        "กลับ"
+      ],
+      "meaning_en": [
+        "but",
+        "yet",
+        "however"
+      ],
+      "part_of_speech": [
+        "adverb"
+      ]
+    },
+    {
+      "id": "aux-原因",
+      "hanzi": "原因",
+      "pinyin": "yuányīn",
+      "quiz_th": "สาเหตุ",
+      "meaning_th": [
+        "สาเหตุ"
+      ],
+      "meaning_en": [
+        "cause",
+        "reason"
+      ],
+      "part_of_speech": [
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-原来",
+      "hanzi": "原来",
+      "pinyin": "yuánlái",
+      "quiz_th": "เดิมที, ที่แท้",
+      "meaning_th": [
+        "เดิมที",
+        "ที่แท้ก็ (เพิ่งรู้)"
+      ],
+      "meaning_en": [
+        "original",
+        "formerly",
+        "so it turns out"
+      ],
+      "part_of_speech": [
+        "adverb",
+        "adjective"
+      ]
+    },
+    {
+      "id": "aux-原谅",
+      "hanzi": "原谅",
+      "pinyin": "yuánliàng",
+      "quiz_th": "ให้อภัย",
+      "meaning_th": [
+        "ให้อภัย"
+      ],
+      "meaning_en": [
+        "to forgive",
+        "to excuse"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-参观",
+      "hanzi": "参观",
+      "pinyin": "cānguān",
+      "quiz_th": "เยี่ยมชม",
+      "meaning_th": [
+        "เยี่ยมชม (พิพิธภัณฑ์ โรงงาน สถานที่)"
+      ],
+      "meaning_en": [
+        "to visit (a place)",
+        "to look around"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-及时",
+      "hanzi": "及时",
+      "pinyin": "jíshí",
+      "quiz_th": "ทันท่วงที",
+      "meaning_th": [
+        "ทันเวลา ทันท่วงที"
+      ],
+      "meaning_en": [
+        "timely",
+        "in time",
+        "promptly"
+      ],
+      "part_of_speech": [
+        "adjective",
+        "adverb"
+      ]
+    },
+    {
+      "id": "aux-发展",
+      "hanzi": "发展",
+      "pinyin": "fāzhǎn",
+      "quiz_th": "พัฒนา",
+      "meaning_th": [
+        "พัฒนา",
+        "การพัฒนา"
+      ],
+      "meaning_en": [
+        "to develop",
+        "development"
+      ],
+      "part_of_speech": [
+        "verb",
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-发现",
+      "hanzi": "发现",
+      "pinyin": "fāxiàn",
+      "quiz_th": "ค้นพบ",
+      "meaning_th": [
+        "ค้นพบ",
+        "พบว่า"
+      ],
+      "meaning_en": [
+        "to discover",
+        "to find"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-发生",
+      "hanzi": "发生",
+      "pinyin": "fāshēng",
+      "quiz_th": "เกิดขึ้น",
+      "meaning_th": [
+        "เกิดขึ้น (เหตุการณ์)"
+      ],
+      "meaning_en": [
+        "to happen",
+        "to occur"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-叔叔",
+      "hanzi": "叔叔",
+      "pinyin": "shūshu",
+      "quiz_th": "อา",
+      "meaning_th": [
+        "อา (น้องชายของพ่อ)",
+        "คำเรียกผู้ชายวัยพ่อ"
+      ],
+      "meaning_en": [
+        "uncle (father's younger brother)"
+      ],
+      "part_of_speech": [
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-另外",
+      "hanzi": "另外",
+      "pinyin": "lìngwài",
+      "quiz_th": "นอกจากนี้",
+      "meaning_th": [
+        "นอกจากนี้",
+        "อีก…หนึ่ง"
+      ],
+      "meaning_en": [
+        "in addition",
+        "other",
+        "another"
+      ],
+      "part_of_speech": [
+        "conjunction",
+        "pronoun"
+      ]
+    },
+    {
+      "id": "aux-只",
+      "hanzi": "只",
+      "pinyin": "zhī",
+      "quiz_th": "ตัว (ลักษณนาม)",
+      "meaning_th": [
+        "ลักษณนามของสัตว์เล็ก นก และของที่เป็นข้างหนึ่งของคู่"
+      ],
+      "meaning_en": [
+        "measure word for small animals, one of a pair"
+      ],
+      "part_of_speech": [
+        "measure word"
+      ]
+    },
+    {
+      "id": "aux-只好",
+      "hanzi": "只好",
+      "pinyin": "zhǐhǎo",
+      "quiz_th": "จำใจต้อง",
+      "meaning_th": [
+        "จำต้อง",
+        "ไม่มีทางเลือกจึง"
+      ],
+      "meaning_en": [
+        "to have to",
+        "to be forced to"
+      ],
+      "part_of_speech": [
+        "adverb"
+      ]
+    },
+    {
+      "id": "aux-只有",
+      "hanzi": "只有",
+      "pinyin": "zhǐyǒu",
+      "quiz_th": "ต่อเมื่อ",
+      "meaning_th": [
+        "ต่อเมื่อ (…才)",
+        "มีเพียง"
+      ],
+      "meaning_en": [
+        "only if",
+        "only"
+      ],
+      "part_of_speech": [
+        "conjunction"
+      ]
+    },
+    {
+      "id": "aux-合格",
+      "hanzi": "合格",
+      "pinyin": "hégé",
+      "quiz_th": "ได้มาตรฐาน",
+      "meaning_th": [
+        "ผ่านเกณฑ์ ได้มาตรฐาน"
+      ],
+      "meaning_en": [
+        "qualified",
+        "up to standard"
+      ],
+      "part_of_speech": [
+        "adjective"
+      ]
+    },
+    {
+      "id": "aux-合适",
+      "hanzi": "合适",
+      "pinyin": "héshì",
+      "quiz_th": "เหมาะสม",
+      "meaning_th": [
+        "เหมาะสม"
+      ],
+      "meaning_en": [
+        "suitable",
+        "appropriate"
+      ],
+      "part_of_speech": [
+        "adjective"
+      ]
+    },
+    {
+      "id": "aux-同意",
+      "hanzi": "同意",
+      "pinyin": "tóngyì",
+      "quiz_th": "เห็นด้วย",
+      "meaning_th": [
+        "เห็นด้วย",
+        "ยินยอม"
+      ],
+      "meaning_en": [
+        "to agree",
+        "to consent"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-向",
+      "hanzi": "向",
+      "pinyin": "xiàng",
+      "quiz_th": "ไปทาง, ต่อ",
+      "meaning_th": [
+        "ไปทาง",
+        "ต่อ (บุพบท)"
+      ],
+      "meaning_en": [
+        "towards",
+        "to"
+      ],
+      "part_of_speech": [
+        "preposition"
+      ]
+    },
+    {
+      "id": "aux-否则",
+      "hanzi": "否则",
+      "pinyin": "fǒuzé",
+      "quiz_th": "มิฉะนั้น",
+      "meaning_th": [
+        "มิฉะนั้น"
+      ],
+      "meaning_en": [
+        "otherwise",
+        "or else"
+      ],
+      "part_of_speech": [
+        "conjunction"
+      ]
+    },
+    {
+      "id": "aux-周末",
+      "hanzi": "周末",
+      "pinyin": "zhōumò",
+      "quiz_th": "สุดสัปดาห์",
+      "meaning_th": [
+        "สุดสัปดาห์"
+      ],
+      "meaning_en": [
+        "weekend"
+      ],
+      "part_of_speech": [
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-味道",
+      "hanzi": "味道",
+      "pinyin": "wèidao",
+      "quiz_th": "รสชาติ",
+      "meaning_th": [
+        "รสชาติ",
+        "กลิ่น"
+      ],
+      "meaning_en": [
+        "taste",
+        "flavor",
+        "smell"
+      ],
+      "part_of_speech": [
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-回复",
+      "hanzi": "回复",
+      "pinyin": "huífù",
+      "quiz_th": "ตอบกลับ",
+      "meaning_th": [
+        "ตอบกลับ (ข้อความ จดหมาย)"
+      ],
+      "meaning_en": [
+        "to reply",
+        "to respond"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-回答",
+      "hanzi": "回答",
+      "pinyin": "huídá",
+      "quiz_th": "ตอบ",
+      "meaning_th": [
+        "ตอบ",
+        "คำตอบ"
+      ],
+      "meaning_en": [
+        "to answer",
+        "answer"
+      ],
+      "part_of_speech": [
+        "verb",
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-场",
+      "hanzi": "场",
+      "pinyin": "chǎng",
+      "quiz_th": "ครั้ง, รอบ",
+      "meaning_th": [
+        "ลักษณนามของเหตุการณ์ที่เกิดขึ้นครบหนึ่งครั้ง (ฝน การแข่งขัน ภาพยนตร์)"
+      ],
+      "meaning_en": [
+        "measure word for events (rain, matches, shows)"
+      ],
+      "part_of_speech": [
+        "measure word"
+      ]
+    },
+    {
+      "id": "aux-增加",
+      "hanzi": "增加",
+      "pinyin": "zēngjiā",
+      "quiz_th": "เพิ่ม",
+      "meaning_th": [
+        "เพิ่ม",
+        "เพิ่มขึ้น"
+      ],
+      "meaning_en": [
+        "to increase",
+        "to raise"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-大约",
+      "hanzi": "大约",
+      "pinyin": "dàyuē",
+      "quiz_th": "ประมาณ",
+      "meaning_th": [
+        "ประมาณ"
+      ],
+      "meaning_en": [
+        "approximately",
+        "about"
+      ],
+      "part_of_speech": [
+        "adverb"
+      ]
+    },
+    {
+      "id": "aux-失望",
+      "hanzi": "失望",
+      "pinyin": "shīwàng",
+      "quiz_th": "ผิดหวัง",
+      "meaning_th": [
+        "ผิดหวัง"
+      ],
+      "meaning_en": [
+        "disappointed",
+        "to lose hope"
+      ],
+      "part_of_speech": [
+        "adjective",
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-头",
+      "hanzi": "头",
+      "pinyin": "tóu",
+      "quiz_th": "ตัว (วัว หมู)",
+      "meaning_th": [
+        "ลักษณนามของสัตว์ใหญ่ เช่น วัว หมู",
+        "หัว"
+      ],
+      "meaning_en": [
+        "measure word for livestock",
+        "head"
+      ],
+      "part_of_speech": [
+        "measure word",
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-好像",
+      "hanzi": "好像",
+      "pinyin": "hǎoxiàng",
+      "quiz_th": "ดูเหมือน",
+      "meaning_th": [
+        "ดูเหมือนว่า",
+        "ราวกับ"
+      ],
+      "meaning_en": [
+        "to seem",
+        "to be like"
+      ],
+      "part_of_speech": [
+        "adverb",
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-如果",
+      "hanzi": "如果",
+      "pinyin": "rúguǒ",
+      "quiz_th": "ถ้า",
+      "meaning_th": [
+        "ถ้า"
+      ],
+      "meaning_en": [
+        "if",
+        "in case"
+      ],
+      "part_of_speech": [
+        "conjunction"
+      ]
+    },
+    {
+      "id": "aux-安全",
+      "hanzi": "安全",
+      "pinyin": "ānquán",
+      "quiz_th": "ปลอดภัย",
+      "meaning_th": [
+        "ปลอดภัย",
+        "ความปลอดภัย"
+      ],
+      "meaning_en": [
+        "safe",
+        "safety"
+      ],
+      "part_of_speech": [
+        "adjective",
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-安静",
+      "hanzi": "安静",
+      "pinyin": "ānjìng",
+      "quiz_th": "เงียบ",
+      "meaning_th": [
+        "เงียบ สงบ"
+      ],
+      "meaning_en": [
+        "quiet",
+        "peaceful"
+      ],
+      "part_of_speech": [
+        "adjective"
+      ]
+    },
+    {
+      "id": "aux-完成",
+      "hanzi": "完成",
+      "pinyin": "wánchéng",
+      "quiz_th": "ทำให้เสร็จ",
+      "meaning_th": [
+        "ทำให้เสร็จ สำเร็จ"
+      ],
+      "meaning_en": [
+        "to complete",
+        "to accomplish"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-客服",
+      "hanzi": "客服",
+      "pinyin": "kèfú",
+      "quiz_th": "ฝ่ายบริการลูกค้า",
+      "meaning_th": [
+        "ฝ่ายบริการลูกค้า"
+      ],
+      "meaning_en": [
+        "customer service"
+      ],
+      "part_of_speech": [
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-对于",
+      "hanzi": "对于",
+      "pinyin": "duìyú",
+      "quiz_th": "ต่อ, สำหรับ",
+      "meaning_th": [
+        "ต่อ",
+        "สำหรับ (บุพบท)"
+      ],
+      "meaning_en": [
+        "regarding",
+        "as for",
+        "to"
+      ],
+      "part_of_speech": [
+        "preposition"
+      ]
+    },
+    {
+      "id": "aux-小心",
+      "hanzi": "小心",
+      "pinyin": "xiǎoxīn",
+      "quiz_th": "ระวัง",
+      "meaning_th": [
+        "ระวัง",
+        "ระมัดระวัง"
+      ],
+      "meaning_en": [
+        "to be careful",
+        "careful"
+      ],
+      "part_of_speech": [
+        "verb",
+        "adjective"
+      ]
+    },
+    {
+      "id": "aux-小费",
+      "hanzi": "小费",
+      "pinyin": "xiǎofèi",
+      "quiz_th": "ทิป",
+      "meaning_th": [
+        "เงินทิป"
+      ],
+      "meaning_en": [
+        "tip",
+        "gratuity"
+      ],
+      "part_of_speech": [
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-已经",
+      "hanzi": "已经",
+      "pinyin": "yǐjīng",
+      "quiz_th": "แล้ว",
+      "meaning_th": [
+        "แล้ว"
+      ],
+      "meaning_en": [
+        "already"
+      ],
+      "part_of_speech": [
+        "adverb"
+      ]
+    },
+    {
+      "id": "aux-希望",
+      "hanzi": "希望",
+      "pinyin": "xīwàng",
+      "quiz_th": "หวัง",
+      "meaning_th": [
+        "หวัง",
+        "ความหวัง"
+      ],
+      "meaning_en": [
+        "to hope",
+        "hope"
+      ],
+      "part_of_speech": [
+        "verb",
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-平时",
+      "hanzi": "平时",
+      "pinyin": "píngshí",
+      "quiz_th": "ยามปกติ",
+      "meaning_th": [
+        "ยามปกติ",
+        "ตามปกติ"
+      ],
+      "meaning_en": [
+        "ordinarily",
+        "in normal times"
+      ],
+      "part_of_speech": [
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-年级",
+      "hanzi": "年级",
+      "pinyin": "niánjí",
+      "quiz_th": "ชั้นปี",
+      "meaning_th": [
+        "ชั้นปี ระดับชั้นเรียน"
+      ],
+      "meaning_en": [
+        "grade",
+        "year (in school)"
+      ],
+      "part_of_speech": [
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-幸好",
+      "hanzi": "幸好",
+      "pinyin": "xìnghǎo",
+      "quiz_th": "โชคดีที่",
+      "meaning_th": [
+        "โชคดีที่"
+      ],
+      "meaning_en": [
+        "fortunately",
+        "luckily"
+      ],
+      "part_of_speech": [
+        "adverb"
+      ]
+    },
+    {
+      "id": "aux-座",
+      "hanzi": "座",
+      "pinyin": "zuò",
+      "quiz_th": "แห่ง, ลูก",
+      "meaning_th": [
+        "ลักษณนามของภูเขา อาคาร สะพาน"
+      ],
+      "meaning_en": [
+        "measure word for mountains, buildings, bridges"
+      ],
+      "part_of_speech": [
+        "measure word"
+      ]
+    },
+    {
+      "id": "aux-座位",
+      "hanzi": "座位",
+      "pinyin": "zuòwèi",
+      "quiz_th": "ที่นั่ง",
+      "meaning_th": [
+        "ที่นั่ง"
+      ],
+      "meaning_en": [
+        "seat"
+      ],
+      "part_of_speech": [
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-建议",
+      "hanzi": "建议",
+      "pinyin": "jiànyì",
+      "quiz_th": "เสนอแนะ",
+      "meaning_th": [
+        "เสนอแนะ",
+        "ข้อเสนอแนะ"
+      ],
+      "meaning_en": [
+        "to suggest",
+        "suggestion"
+      ],
+      "part_of_speech": [
+        "verb",
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-开展",
+      "hanzi": "开展",
+      "pinyin": "kāizhǎn",
+      "quiz_th": "จัด, ดำเนิน",
+      "meaning_th": [
+        "จัด ดำเนิน (กิจกรรม งาน) ให้ขยายวงกว้าง"
+      ],
+      "meaning_en": [
+        "to launch",
+        "to carry out",
+        "to develop"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-弄",
+      "hanzi": "弄",
+      "pinyin": "nòng",
+      "quiz_th": "ทำ (ภาษาพูด)",
+      "meaning_th": [
+        "ทำ",
+        "จัดการ",
+        "ทำให้ (เป็นผล)"
+      ],
+      "meaning_en": [
+        "to do",
+        "to make",
+        "to handle"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-引起",
+      "hanzi": "引起",
+      "pinyin": "yǐnqǐ",
+      "quiz_th": "ก่อให้เกิด",
+      "meaning_th": [
+        "ก่อให้เกิด",
+        "ดึงดูด (ความสนใจ)"
+      ],
+      "meaning_en": [
+        "to cause",
+        "to arouse",
+        "to give rise to"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-张",
+      "hanzi": "张",
+      "pinyin": "zhāng",
+      "quiz_th": "แผ่น, ตัว",
+      "meaning_th": [
+        "ลักษณนามของสิ่งแบน (กระดาษ ตั๋ว โต๊ะ เตียง)"
+      ],
+      "meaning_en": [
+        "measure word for flat objects"
+      ],
+      "part_of_speech": [
+        "measure word"
+      ]
+    },
+    {
+      "id": "aux-当作",
+      "hanzi": "当作",
+      "pinyin": "dàngzuò",
+      "quiz_th": "ถือเป็น",
+      "meaning_th": [
+        "ถือว่าเป็น",
+        "ใช้แทน"
+      ],
+      "meaning_en": [
+        "to treat as",
+        "to regard as"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-录用",
+      "hanzi": "录用",
+      "pinyin": "lùyòng",
+      "quiz_th": "รับเข้าทำงาน",
+      "meaning_th": [
+        "รับเข้าทำงาน"
+      ],
+      "meaning_en": [
+        "to hire",
+        "to employ"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-往",
+      "hanzi": "往",
+      "pinyin": "wǎng",
+      "quiz_th": "ไปทาง",
+      "meaning_th": [
+        "ไปทาง (บอกทิศการเคลื่อนที่)"
+      ],
+      "meaning_en": [
+        "towards",
+        "to (a direction)"
+      ],
+      "part_of_speech": [
+        "preposition"
+      ]
+    },
+    {
+      "id": "aux-往往",
+      "hanzi": "往往",
+      "pinyin": "wǎngwǎng",
+      "quiz_th": "มักจะ",
+      "meaning_th": [
+        "มักจะ (จากประสบการณ์)"
+      ],
+      "meaning_en": [
+        "often",
+        "frequently",
+        "usually"
+      ],
+      "part_of_speech": [
+        "adverb"
+      ]
+    },
+    {
+      "id": "aux-很",
+      "hanzi": "很",
+      "pinyin": "hěn",
+      "quiz_th": "มาก",
+      "meaning_th": [
+        "มาก"
+      ],
+      "meaning_en": [
+        "very",
+        "quite"
+      ],
+      "part_of_speech": [
+        "adverb"
+      ]
+    },
+    {
+      "id": "aux-心情",
+      "hanzi": "心情",
+      "pinyin": "xīnqíng",
+      "quiz_th": "อารมณ์",
+      "meaning_th": [
+        "อารมณ์ความรู้สึก"
+      ],
+      "meaning_en": [
+        "mood",
+        "state of mind"
+      ],
+      "part_of_speech": [
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-心里",
+      "hanzi": "心里",
+      "pinyin": "xīnli",
+      "quiz_th": "ในใจ",
+      "meaning_th": [
+        "ในใจ"
+      ],
+      "meaning_en": [
+        "in one's heart",
+        "in one's mind"
+      ],
+      "part_of_speech": [
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-必须",
+      "hanzi": "必须",
+      "pinyin": "bìxū",
+      "quiz_th": "ต้อง",
+      "meaning_th": [
+        "ต้อง"
+      ],
+      "meaning_en": [
+        "must",
+        "have to"
+      ],
+      "part_of_speech": [
+        "adverb"
+      ]
+    },
+    {
+      "id": "aux-性格",
+      "hanzi": "性格",
+      "pinyin": "xìnggé",
+      "quiz_th": "นิสัย",
+      "meaning_th": [
+        "นิสัยใจคอ"
+      ],
+      "meaning_en": [
+        "personality",
+        "character",
+        "temperament"
+      ],
+      "part_of_speech": [
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-总结",
+      "hanzi": "总结",
+      "pinyin": "zǒngjié",
+      "quiz_th": "สรุป",
+      "meaning_th": [
+        "สรุป (บทเรียน ผลงาน)",
+        "บทสรุป"
+      ],
+      "meaning_en": [
+        "to summarize",
+        "summary"
+      ],
+      "part_of_speech": [
+        "verb",
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-意思",
+      "hanzi": "意思",
+      "pinyin": "yìsi",
+      "quiz_th": "ความหมาย",
+      "meaning_th": [
+        "ความหมาย",
+        "ความคิด เจตนา"
+      ],
+      "meaning_en": [
+        "meaning",
+        "idea"
+      ],
+      "part_of_speech": [
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-感动",
+      "hanzi": "感动",
+      "pinyin": "gǎndòng",
+      "quiz_th": "ซาบซึ้งใจ",
+      "meaning_th": [
+        "ซาบซึ้ง ประทับใจ",
+        "ทำให้ซาบซึ้ง"
+      ],
+      "meaning_en": [
+        "to be moved",
+        "touching"
+      ],
+      "part_of_speech": [
+        "verb",
+        "adjective"
+      ]
+    },
+    {
+      "id": "aux-感染",
+      "hanzi": "感染",
+      "pinyin": "gǎnrǎn",
+      "quiz_th": "ติดเชื้อ",
+      "meaning_th": [
+        "ติดเชื้อ",
+        "มีอิทธิพลต่ออารมณ์"
+      ],
+      "meaning_en": [
+        "to infect",
+        "infection"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-感觉",
+      "hanzi": "感觉",
+      "pinyin": "gǎnjué",
+      "quiz_th": "รู้สึก",
+      "meaning_th": [
+        "รู้สึก",
+        "ความรู้สึก"
+      ],
+      "meaning_en": [
+        "to feel",
+        "feeling"
+      ],
+      "part_of_speech": [
+        "verb",
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-感谢",
+      "hanzi": "感谢",
+      "pinyin": "gǎnxiè",
+      "quiz_th": "ขอบคุณ",
+      "meaning_th": [
+        "ขอบคุณ"
+      ],
+      "meaning_en": [
+        "to thank",
+        "gratitude"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-成为",
+      "hanzi": "成为",
+      "pinyin": "chéngwéi",
+      "quiz_th": "กลายเป็น",
+      "meaning_th": [
+        "กลายเป็น"
+      ],
+      "meaning_en": [
+        "to become"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-成绩",
+      "hanzi": "成绩",
+      "pinyin": "chéngjì",
+      "quiz_th": "ผลการเรียน",
+      "meaning_th": [
+        "ผลการเรียน",
+        "ผลงาน ผลสำเร็จ"
+      ],
+      "meaning_en": [
+        "grade",
+        "result",
+        "achievement"
+      ],
+      "part_of_speech": [
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-战胜",
+      "hanzi": "战胜",
+      "pinyin": "zhànshèng",
+      "quiz_th": "เอาชนะ",
+      "meaning_th": [
+        "เอาชนะ (ศัตรู คู่แข่ง โรค)"
+      ],
+      "meaning_en": [
+        "to defeat",
+        "to overcome"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-戴",
+      "hanzi": "戴",
+      "pinyin": "dài",
+      "quiz_th": "สวม (หมวก แว่น)",
+      "meaning_th": [
+        "สวม (หมวก แว่นตา นาฬิกา เครื่องประดับ)"
+      ],
+      "meaning_en": [
+        "to wear (hat, glasses, accessories)"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-打折",
+      "hanzi": "打折",
+      "pinyin": "dǎzhé",
+      "quiz_th": "ลดราคา",
+      "meaning_th": [
+        "ลดราคา"
+      ],
+      "meaning_en": [
+        "to give a discount"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-担心",
+      "hanzi": "担心",
+      "pinyin": "dānxīn",
+      "quiz_th": "เป็นห่วง",
+      "meaning_th": [
+        "เป็นห่วง กังวล"
+      ],
+      "meaning_en": [
+        "to worry"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-指出",
+      "hanzi": "指出",
+      "pinyin": "zhǐchū",
+      "quiz_th": "ชี้ให้เห็น",
+      "meaning_th": [
+        "ชี้ให้เห็น ระบุ"
+      ],
+      "meaning_en": [
+        "to point out"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-按时",
+      "hanzi": "按时",
+      "pinyin": "ànshí",
+      "quiz_th": "ตามเวลา",
+      "meaning_th": [
+        "ตามเวลาที่กำหนด"
+      ],
+      "meaning_en": [
+        "on time",
+        "on schedule"
+      ],
+      "part_of_speech": [
+        "adverb"
+      ]
+    },
+    {
+      "id": "aux-损坏",
+      "hanzi": "损坏",
+      "pinyin": "sǔnhuài",
+      "quiz_th": "ชำรุด",
+      "meaning_th": [
+        "ทำให้ชำรุดเสียหาย"
+      ],
+      "meaning_en": [
+        "to damage",
+        "to break"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-推迟",
+      "hanzi": "推迟",
+      "pinyin": "tuīchí",
+      "quiz_th": "เลื่อนออกไป",
+      "meaning_th": [
+        "เลื่อนเวลาออกไป"
+      ],
+      "meaning_en": [
+        "to postpone",
+        "to delay"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-提醒",
+      "hanzi": "提醒",
+      "pinyin": "tíxǐng",
+      "quiz_th": "เตือน",
+      "meaning_th": [
+        "เตือน (ให้นึกได้)"
+      ],
+      "meaning_en": [
+        "to remind",
+        "to alert"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-支持",
+      "hanzi": "支持",
+      "pinyin": "zhīchí",
+      "quiz_th": "สนับสนุน",
+      "meaning_th": [
+        "สนับสนุน"
+      ],
+      "meaning_en": [
+        "to support"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-收货",
+      "hanzi": "收货",
+      "pinyin": "shōuhuò",
+      "quiz_th": "รับสินค้า",
+      "meaning_th": [
+        "รับสินค้า"
+      ],
+      "meaning_en": [
+        "to receive goods"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-改变",
+      "hanzi": "改变",
+      "pinyin": "gǎibiàn",
+      "quiz_th": "เปลี่ยน",
+      "meaning_th": [
+        "เปลี่ยนแปลง"
+      ],
+      "meaning_en": [
+        "to change",
+        "to alter"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-故障",
+      "hanzi": "故障",
+      "pinyin": "gùzhàng",
+      "quiz_th": "ขัดข้อง",
+      "meaning_th": [
+        "เครื่องขัดข้อง ชำรุด"
+      ],
+      "meaning_en": [
+        "malfunction",
+        "breakdown"
+      ],
+      "part_of_speech": [
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-效果",
+      "hanzi": "效果",
+      "pinyin": "xiàoguǒ",
+      "quiz_th": "ผลลัพธ์",
+      "meaning_th": [
+        "ผล",
+        "ประสิทธิผล"
+      ],
+      "meaning_en": [
+        "effect",
+        "result"
+      ],
+      "part_of_speech": [
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-数字",
+      "hanzi": "数字",
+      "pinyin": "shùzì",
+      "quiz_th": "ตัวเลข",
+      "meaning_th": [
+        "ตัวเลข",
+        "ดิจิทัล"
+      ],
+      "meaning_en": [
+        "number",
+        "digit",
+        "digital"
+      ],
+      "part_of_speech": [
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-文化",
+      "hanzi": "文化",
+      "pinyin": "wénhuà",
+      "quiz_th": "วัฒนธรรม",
+      "meaning_th": [
+        "วัฒนธรรม",
+        "การศึกษา ความรู้"
+      ],
+      "meaning_en": [
+        "culture",
+        "education"
+      ],
+      "part_of_speech": [
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-方便",
+      "hanzi": "方便",
+      "pinyin": "fāngbiàn",
+      "quiz_th": "สะดวก",
+      "meaning_th": [
+        "สะดวก",
+        "ทำให้สะดวก"
+      ],
+      "meaning_en": [
+        "convenient",
+        "to make easy"
+      ],
+      "part_of_speech": [
+        "adjective"
+      ]
+    },
+    {
+      "id": "aux-方法",
+      "hanzi": "方法",
+      "pinyin": "fāngfǎ",
+      "quiz_th": "วิธี",
+      "meaning_th": [
+        "วิธีการ"
+      ],
+      "meaning_en": [
+        "method",
+        "way"
+      ],
+      "part_of_speech": [
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-景色",
+      "hanzi": "景色",
+      "pinyin": "jǐngsè",
+      "quiz_th": "ทิวทัศน์",
+      "meaning_th": [
+        "ทิวทัศน์ วิว"
+      ],
+      "meaning_en": [
+        "scenery",
+        "view"
+      ],
+      "part_of_speech": [
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-有点儿",
+      "hanzi": "有点儿",
+      "pinyin": "yǒudiǎnr",
+      "quiz_th": "นิดหน่อย",
+      "meaning_th": [
+        "นิดหน่อย ค่อนข้าง (มักไม่พอใจ)"
+      ],
+      "meaning_en": [
+        "a little",
+        "somewhat"
+      ],
+      "part_of_speech": [
+        "adverb"
+      ]
+    },
+    {
+      "id": "aux-未免",
+      "hanzi": "未免",
+      "pinyin": "wèimiǎn",
+      "quiz_th": "ออกจะ…เกินไป",
+      "meaning_th": [
+        "ออกจะ…เกินไป"
+      ],
+      "meaning_en": [
+        "rather",
+        "a bit too"
+      ],
+      "part_of_speech": [
+        "adverb"
+      ]
+    },
+    {
+      "id": "aux-本",
+      "hanzi": "本",
+      "pinyin": "běn",
+      "quiz_th": "เล่ม",
+      "meaning_th": [
+        "ลักษณนามของหนังสือ สมุด"
+      ],
+      "meaning_en": [
+        "measure word for books"
+      ],
+      "part_of_speech": [
+        "measure word"
+      ]
+    },
+    {
+      "id": "aux-本来",
+      "hanzi": "本来",
+      "pinyin": "běnlái",
+      "quiz_th": "เดิมที",
+      "meaning_th": [
+        "เดิมที",
+        "แน่นอนอยู่แล้ว"
+      ],
+      "meaning_en": [
+        "originally",
+        "of course"
+      ],
+      "part_of_speech": [
+        "adverb"
+      ]
+    },
+    {
+      "id": "aux-机会",
+      "hanzi": "机会",
+      "pinyin": "jīhuì",
+      "quiz_th": "โอกาส",
+      "meaning_th": [
+        "โอกาส"
+      ],
+      "meaning_en": [
+        "opportunity",
+        "chance"
+      ],
+      "part_of_speech": [
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-材料",
+      "hanzi": "材料",
+      "pinyin": "cáiliào",
+      "quiz_th": "วัสดุ",
+      "meaning_th": [
+        "วัสดุ",
+        "เอกสารข้อมูลประกอบ"
+      ],
+      "meaning_en": [
+        "material",
+        "data"
+      ],
+      "part_of_speech": [
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-条",
+      "hanzi": "条",
+      "pinyin": "tiáo",
+      "quiz_th": "เส้น, ข้อ",
+      "meaning_th": [
+        "ลักษณนามของสิ่งยาว (ถนน ปลา) และข่าว กฎ"
+      ],
+      "meaning_en": [
+        "measure word for long things, items"
+      ],
+      "part_of_speech": [
+        "measure word"
+      ]
+    },
+    {
+      "id": "aux-根据",
+      "hanzi": "根据",
+      "pinyin": "gēnjù",
+      "quiz_th": "ตาม",
+      "meaning_th": [
+        "ตาม อ้างอิงจาก",
+        "หลักฐาน"
+      ],
+      "meaning_en": [
+        "according to",
+        "basis"
+      ],
+      "part_of_speech": [
+        "preposition",
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-棵",
+      "hanzi": "棵",
+      "pinyin": "kē",
+      "quiz_th": "ต้น",
+      "meaning_th": [
+        "ลักษณนามของต้นไม้ พืช"
+      ],
+      "meaning_en": [
+        "measure word for trees and plants"
+      ],
+      "part_of_speech": [
+        "measure word"
+      ]
+    },
+    {
+      "id": "aux-次",
+      "hanzi": "次",
+      "pinyin": "cì",
+      "quiz_th": "ครั้ง",
+      "meaning_th": [
+        "ครั้ง"
+      ],
+      "meaning_en": [
+        "time",
+        "occurrence"
+      ],
+      "part_of_speech": [
+        "measure word"
+      ]
+    },
+    {
+      "id": "aux-正式",
+      "hanzi": "正式",
+      "pinyin": "zhèngshì",
+      "quiz_th": "เป็นทางการ",
+      "meaning_th": [
+        "เป็นทางการ"
+      ],
+      "meaning_en": [
+        "formal",
+        "official"
+      ],
+      "part_of_speech": [
+        "adjective"
+      ]
+    },
+    {
+      "id": "aux-正确",
+      "hanzi": "正确",
+      "pinyin": "zhèngquè",
+      "quiz_th": "ถูกต้อง",
+      "meaning_th": [
+        "ถูกต้อง"
+      ],
+      "meaning_en": [
+        "correct",
+        "right"
+      ],
+      "part_of_speech": [
+        "adjective"
+      ]
+    },
+    {
+      "id": "aux-比较",
+      "hanzi": "比较",
+      "pinyin": "bǐjiào",
+      "quiz_th": "เปรียบเทียบ, ค่อนข้าง",
+      "meaning_th": [
+        "เปรียบเทียบ",
+        "ค่อนข้าง"
+      ],
+      "meaning_en": [
+        "to compare",
+        "relatively"
+      ],
+      "part_of_speech": [
+        "verb",
+        "adverb"
+      ]
+    },
+    {
+      "id": "aux-气愤",
+      "hanzi": "气愤",
+      "pinyin": "qìfèn",
+      "quiz_th": "โกรธเคือง",
+      "meaning_th": [
+        "โกรธเคือง ขุ่นเคือง"
+      ],
+      "meaning_en": [
+        "indignant",
+        "angry"
+      ],
+      "part_of_speech": [
+        "adjective"
+      ]
+    },
+    {
+      "id": "aux-洗澡",
+      "hanzi": "洗澡",
+      "pinyin": "xǐzǎo",
+      "quiz_th": "อาบน้ำ",
+      "meaning_th": [
+        "อาบน้ำ"
+      ],
+      "meaning_en": [
+        "to take a bath",
+        "to shower"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-满意",
+      "hanzi": "满意",
+      "pinyin": "mǎnyì",
+      "quiz_th": "พอใจ",
+      "meaning_th": [
+        "พอใจ"
+      ],
+      "meaning_en": [
+        "satisfied",
+        "pleased"
+      ],
+      "part_of_speech": [
+        "adjective"
+      ]
+    },
+    {
+      "id": "aux-激动",
+      "hanzi": "激动",
+      "pinyin": "jīdòng",
+      "quiz_th": "ตื่นเต้น",
+      "meaning_th": [
+        "ตื่นเต้น ซาบซึ้งจนอารมณ์พุ่ง"
+      ],
+      "meaning_en": [
+        "excited",
+        "emotional"
+      ],
+      "part_of_speech": [
+        "adjective"
+      ]
+    },
+    {
+      "id": "aux-热情",
+      "hanzi": "热情",
+      "pinyin": "rèqíng",
+      "quiz_th": "อบอุ่น กระตือรือร้น",
+      "meaning_th": [
+        "อบอุ่น กระตือรือร้น",
+        "ความกระตือรือร้น"
+      ],
+      "meaning_en": [
+        "enthusiastic",
+        "warm",
+        "passion"
+      ],
+      "part_of_speech": [
+        "adjective",
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-照样",
+      "hanzi": "照样",
+      "pinyin": "zhàoyàng",
+      "quiz_th": "เหมือนเดิม",
+      "meaning_th": [
+        "ยังคงเหมือนเดิม",
+        "ตามแบบ"
+      ],
+      "meaning_en": [
+        "as before",
+        "all the same"
+      ],
+      "part_of_speech": [
+        "adverb"
+      ]
+    },
+    {
+      "id": "aux-特别",
+      "hanzi": "特别",
+      "pinyin": "tèbié",
+      "quiz_th": "พิเศษ",
+      "meaning_th": [
+        "พิเศษ",
+        "เป็นพิเศษ อย่างมาก"
+      ],
+      "meaning_en": [
+        "special",
+        "especially"
+      ],
+      "part_of_speech": [
+        "adjective",
+        "adverb"
+      ]
+    },
+    {
+      "id": "aux-特点",
+      "hanzi": "特点",
+      "pinyin": "tèdiǎn",
+      "quiz_th": "ลักษณะเด่น",
+      "meaning_th": [
+        "ลักษณะเด่น จุดเด่น"
+      ],
+      "meaning_en": [
+        "characteristic",
+        "feature"
+      ],
+      "part_of_speech": [
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-理想",
+      "hanzi": "理想",
+      "pinyin": "lǐxiǎng",
+      "quiz_th": "อุดมคติ",
+      "meaning_th": [
+        "อุดมคติ ความใฝ่ฝัน",
+        "ดีตามที่หวัง"
+      ],
+      "meaning_en": [
+        "ideal",
+        "dream"
+      ],
+      "part_of_speech": [
+        "noun",
+        "adjective"
+      ]
+    },
+    {
+      "id": "aux-理解",
+      "hanzi": "理解",
+      "pinyin": "lǐjiě",
+      "quiz_th": "เข้าใจ",
+      "meaning_th": [
+        "เข้าใจ (เหตุผล ความรู้สึก)"
+      ],
+      "meaning_en": [
+        "to understand",
+        "to comprehend"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-由于",
+      "hanzi": "由于",
+      "pinyin": "yóuyú",
+      "quiz_th": "เนื่องจาก",
+      "meaning_th": [
+        "เนื่องจาก"
+      ],
+      "meaning_en": [
+        "due to",
+        "because of"
+      ],
+      "part_of_speech": [
+        "preposition",
+        "conjunction"
+      ]
+    },
+    {
+      "id": "aux-目的",
+      "hanzi": "目的",
+      "pinyin": "mùdì",
+      "quiz_th": "จุดประสงค์",
+      "meaning_th": [
+        "จุดประสงค์"
+      ],
+      "meaning_en": [
+        "purpose",
+        "aim"
+      ],
+      "part_of_speech": [
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-相信",
+      "hanzi": "相信",
+      "pinyin": "xiāngxìn",
+      "quiz_th": "เชื่อ",
+      "meaning_th": [
+        "เชื่อ"
+      ],
+      "meaning_en": [
+        "to believe",
+        "to trust"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-相同",
+      "hanzi": "相同",
+      "pinyin": "xiāngtóng",
+      "quiz_th": "เหมือนกัน",
+      "meaning_th": [
+        "เหมือนกัน"
+      ],
+      "meaning_en": [
+        "identical",
+        "the same"
+      ],
+      "part_of_speech": [
+        "adjective"
+      ]
+    },
+    {
+      "id": "aux-看法",
+      "hanzi": "看法",
+      "pinyin": "kànfǎ",
+      "quiz_th": "ความคิดเห็น",
+      "meaning_th": [
+        "ความคิดเห็น มุมมอง"
+      ],
+      "meaning_en": [
+        "view",
+        "opinion"
+      ],
+      "part_of_speech": [
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-真是",
+      "hanzi": "真是",
+      "pinyin": "zhēnshi",
+      "quiz_th": "ช่าง…จริง ๆ",
+      "meaning_th": [
+        "ช่าง…จริง ๆ",
+        "จริง ๆ เลย (อุทาน)"
+      ],
+      "meaning_en": [
+        "really",
+        "indeed"
+      ],
+      "part_of_speech": [
+        "adverb"
+      ]
+    },
+    {
+      "id": "aux-知识",
+      "hanzi": "知识",
+      "pinyin": "zhīshi",
+      "quiz_th": "ความรู้",
+      "meaning_th": [
+        "ความรู้"
+      ],
+      "meaning_en": [
+        "knowledge"
+      ],
+      "part_of_speech": [
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-知道",
+      "hanzi": "知道",
+      "pinyin": "zhīdào",
+      "quiz_th": "รู้",
+      "meaning_th": [
+        "รู้"
+      ],
+      "meaning_en": [
+        "to know"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-确实",
+      "hanzi": "确实",
+      "pinyin": "quèshí",
+      "quiz_th": "จริง ๆ",
+      "meaning_th": [
+        "จริง ๆ",
+        "แน่นอน ถูกต้อง"
+      ],
+      "meaning_en": [
+        "indeed",
+        "truly",
+        "reliable"
+      ],
+      "part_of_speech": [
+        "adverb",
+        "adjective"
+      ]
+    },
+    {
+      "id": "aux-禁止",
+      "hanzi": "禁止",
+      "pinyin": "jìnzhǐ",
+      "quiz_th": "ห้าม",
+      "meaning_th": [
+        "ห้าม"
+      ],
+      "meaning_en": [
+        "to prohibit",
+        "to forbid"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-穿",
+      "hanzi": "穿",
+      "pinyin": "chuān",
+      "quiz_th": "สวม (เสื้อผ้า)",
+      "meaning_th": [
+        "สวม ใส่ (เสื้อผ้า รองเท้า)"
+      ],
+      "meaning_en": [
+        "to wear (clothes, shoes)"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-突然",
+      "hanzi": "突然",
+      "pinyin": "tūrán",
+      "quiz_th": "ทันใดนั้น",
+      "meaning_th": [
+        "ทันใดนั้น",
+        "กะทันหัน"
+      ],
+      "meaning_en": [
+        "suddenly",
+        "sudden"
+      ],
+      "part_of_speech": [
+        "adverb",
+        "adjective"
+      ]
+    },
+    {
+      "id": "aux-竟然",
+      "hanzi": "竟然",
+      "pinyin": "jìngrán",
+      "quiz_th": "ไม่คิดว่าจะ",
+      "meaning_th": [
+        "ไม่คาดคิดว่า",
+        "กลับ…ได้"
+      ],
+      "meaning_en": [
+        "unexpectedly",
+        "to one's surprise"
+      ],
+      "part_of_speech": [
+        "adverb"
+      ]
+    },
+    {
+      "id": "aux-篇",
+      "hanzi": "篇",
+      "pinyin": "piān",
+      "quiz_th": "บท (บทความ)",
+      "meaning_th": [
+        "ลักษณนามของบทความ เรียงความ"
+      ],
+      "meaning_en": [
+        "measure word for articles, essays"
+      ],
+      "part_of_speech": [
+        "measure word"
+      ]
+    },
+    {
+      "id": "aux-粒",
+      "hanzi": "粒",
+      "pinyin": "lì",
+      "quiz_th": "เม็ด",
+      "meaning_th": [
+        "ลักษณนามของเมล็ด เม็ดเล็ก ๆ"
+      ],
+      "meaning_en": [
+        "measure word for grains, small particles"
+      ],
+      "part_of_speech": [
+        "measure word"
+      ]
+    },
+    {
+      "id": "aux-紧张",
+      "hanzi": "紧张",
+      "pinyin": "jǐnzhāng",
+      "quiz_th": "ตึงเครียด",
+      "meaning_th": [
+        "ตึงเครียด ตื่นเต้น",
+        "ขาดแคลน"
+      ],
+      "meaning_en": [
+        "nervous",
+        "tense",
+        "in short supply"
+      ],
+      "part_of_speech": [
+        "adjective"
+      ]
+    },
+    {
+      "id": "aux-终于",
+      "hanzi": "终于",
+      "pinyin": "zhōngyú",
+      "quiz_th": "ในที่สุด",
+      "meaning_th": [
+        "ในที่สุด"
+      ],
+      "meaning_en": [
+        "finally",
+        "at last"
+      ],
+      "part_of_speech": [
+        "adverb"
+      ]
+    },
+    {
+      "id": "aux-经历",
+      "hanzi": "经历",
+      "pinyin": "jīnglì",
+      "quiz_th": "ประสบการณ์ที่ผ่านมา",
+      "meaning_th": [
+        "ผ่านประสบการณ์",
+        "เรื่องที่เคยผ่านมา"
+      ],
+      "meaning_en": [
+        "to experience",
+        "experience (events)"
+      ],
+      "part_of_speech": [
+        "verb",
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-经验",
+      "hanzi": "经验",
+      "pinyin": "jīngyàn",
+      "quiz_th": "ประสบการณ์ (ความชำนาญ)",
+      "meaning_th": [
+        "ประสบการณ์ ความชำนาญที่สั่งสม"
+      ],
+      "meaning_en": [
+        "experience (know-how)"
+      ],
+      "part_of_speech": [
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-结果",
+      "hanzi": "结果",
+      "pinyin": "jiéguǒ",
+      "quiz_th": "ผลลัพธ์",
+      "meaning_th": [
+        "ผลลัพธ์",
+        "ผลสุดท้ายคือ"
+      ],
+      "meaning_en": [
+        "result",
+        "outcome",
+        "as a result"
+      ],
+      "part_of_speech": [
+        "noun",
+        "conjunction"
+      ]
+    },
+    {
+      "id": "aux-继续",
+      "hanzi": "继续",
+      "pinyin": "jìxù",
+      "quiz_th": "ทำต่อ",
+      "meaning_th": [
+        "ทำต่อไป ดำเนินต่อ"
+      ],
+      "meaning_en": [
+        "to continue",
+        "to go on"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-缩小",
+      "hanzi": "缩小",
+      "pinyin": "suōxiǎo",
+      "quiz_th": "ย่อลง",
+      "meaning_th": [
+        "ย่อขนาด ลดขอบเขต"
+      ],
+      "meaning_en": [
+        "to reduce",
+        "to shrink",
+        "to narrow"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-缺少",
+      "hanzi": "缺少",
+      "pinyin": "quēshǎo",
+      "quiz_th": "ขาด",
+      "meaning_th": [
+        "ขาด มีไม่พอ"
+      ],
+      "meaning_en": [
+        "to lack",
+        "to be short of"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-缺点",
+      "hanzi": "缺点",
+      "pinyin": "quēdiǎn",
+      "quiz_th": "ข้อเสีย",
+      "meaning_th": [
+        "ข้อเสีย จุดอ่อน"
+      ],
+      "meaning_en": [
+        "shortcoming",
+        "weakness",
+        "defect"
+      ],
+      "part_of_speech": [
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-美丽",
+      "hanzi": "美丽",
+      "pinyin": "měilì",
+      "quiz_th": "สวยงาม",
+      "meaning_th": [
+        "สวยงาม"
+      ],
+      "meaning_en": [
+        "beautiful"
+      ],
+      "part_of_speech": [
+        "adjective"
+      ]
+    },
+    {
+      "id": "aux-老师",
+      "hanzi": "老师",
+      "pinyin": "lǎoshī",
+      "quiz_th": "ครู",
+      "meaning_th": [
+        "ครู อาจารย์"
+      ],
+      "meaning_en": [
+        "teacher"
+      ],
+      "part_of_speech": [
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-联系",
+      "hanzi": "联系",
+      "pinyin": "liánxì",
+      "quiz_th": "ติดต่อ",
+      "meaning_th": [
+        "ติดต่อ",
+        "ความเกี่ยวข้อง"
+      ],
+      "meaning_en": [
+        "to contact",
+        "to connect",
+        "connection"
+      ],
+      "part_of_speech": [
+        "verb",
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-能力",
+      "hanzi": "能力",
+      "pinyin": "nénglì",
+      "quiz_th": "ความสามารถ",
+      "meaning_th": [
+        "ความสามารถ"
+      ],
+      "meaning_en": [
+        "ability",
+        "capability"
+      ],
+      "part_of_speech": [
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-自助",
+      "hanzi": "自助",
+      "pinyin": "zìzhù",
+      "quiz_th": "บริการตนเอง",
+      "meaning_th": [
+        "บริการตนเอง"
+      ],
+      "meaning_en": [
+        "self-service"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-至少",
+      "hanzi": "至少",
+      "pinyin": "zhìshǎo",
+      "quiz_th": "อย่างน้อย",
+      "meaning_th": [
+        "อย่างน้อย"
+      ],
+      "meaning_en": [
+        "at least"
+      ],
+      "part_of_speech": [
+        "adverb"
+      ]
+    },
+    {
+      "id": "aux-舒服",
+      "hanzi": "舒服",
+      "pinyin": "shūfu",
+      "quiz_th": "สบาย",
+      "meaning_th": [
+        "สบาย (ร่างกาย ความรู้สึก)"
+      ],
+      "meaning_en": [
+        "comfortable",
+        "to feel well"
+      ],
+      "part_of_speech": [
+        "adjective"
+      ]
+    },
+    {
+      "id": "aux-节约",
+      "hanzi": "节约",
+      "pinyin": "jiéyuē",
+      "quiz_th": "ประหยัด",
+      "meaning_th": [
+        "ประหยัด (ทรัพยากร)"
+      ],
+      "meaning_en": [
+        "to economize",
+        "to save"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-行程",
+      "hanzi": "行程",
+      "pinyin": "xíngchéng",
+      "quiz_th": "กำหนดการเดินทาง",
+      "meaning_th": [
+        "กำหนดการเดินทาง",
+        "ระยะทางที่เดิน"
+      ],
+      "meaning_en": [
+        "itinerary",
+        "journey"
+      ],
+      "part_of_speech": [
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-表扬",
+      "hanzi": "表扬",
+      "pinyin": "biǎoyáng",
+      "quiz_th": "ชมเชย",
+      "meaning_th": [
+        "ชมเชย (อย่างเป็นทางการ)"
+      ],
+      "meaning_en": [
+        "to praise",
+        "to commend"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-表示",
+      "hanzi": "表示",
+      "pinyin": "biǎoshì",
+      "quiz_th": "แสดง",
+      "meaning_th": [
+        "แสดง (ความรู้สึก ท่าที)",
+        "หมายความว่า"
+      ],
+      "meaning_en": [
+        "to express",
+        "to show",
+        "to indicate"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-要求",
+      "hanzi": "要求",
+      "pinyin": "yāoqiú",
+      "quiz_th": "เรียกร้อง",
+      "meaning_th": [
+        "เรียกร้อง",
+        "ข้อกำหนด"
+      ],
+      "meaning_en": [
+        "to require",
+        "to request",
+        "requirement"
+      ],
+      "part_of_speech": [
+        "verb",
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-计划",
+      "hanzi": "计划",
+      "pinyin": "jìhuà",
+      "quiz_th": "แผน",
+      "meaning_th": [
+        "แผนการ",
+        "วางแผน"
+      ],
+      "meaning_en": [
+        "plan",
+        "to plan"
+      ],
+      "part_of_speech": [
+        "noun",
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-认识",
+      "hanzi": "认识",
+      "pinyin": "rènshi",
+      "quiz_th": "รู้จัก",
+      "meaning_th": [
+        "รู้จัก",
+        "ความเข้าใจ"
+      ],
+      "meaning_en": [
+        "to know (someone)",
+        "to recognize",
+        "understanding"
+      ],
+      "part_of_speech": [
+        "verb",
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-讨论",
+      "hanzi": "讨论",
+      "pinyin": "tǎolùn",
+      "quiz_th": "อภิปราย",
+      "meaning_th": [
+        "อภิปราย หารือ"
+      ],
+      "meaning_en": [
+        "to discuss",
+        "discussion"
+      ],
+      "part_of_speech": [
+        "verb",
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-证明",
+      "hanzi": "证明",
+      "pinyin": "zhèngmíng",
+      "quiz_th": "พิสูจน์",
+      "meaning_th": [
+        "พิสูจน์",
+        "หนังสือรับรอง"
+      ],
+      "meaning_en": [
+        "to prove",
+        "certificate"
+      ],
+      "part_of_speech": [
+        "verb",
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-试验",
+      "hanzi": "试验",
+      "pinyin": "shìyàn",
+      "quiz_th": "ทดลองใช้",
+      "meaning_th": [
+        "ทดลองใช้ ทดสอบ"
+      ],
+      "meaning_en": [
+        "to test",
+        "trial"
+      ],
+      "part_of_speech": [
+        "verb",
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-诚实",
+      "hanzi": "诚实",
+      "pinyin": "chéngshí",
+      "quiz_th": "ซื่อสัตย์",
+      "meaning_th": [
+        "ซื่อสัตย์ ไม่โกหก"
+      ],
+      "meaning_en": [
+        "honest"
+      ],
+      "part_of_speech": [
+        "adjective"
+      ]
+    },
+    {
+      "id": "aux-误会",
+      "hanzi": "误会",
+      "pinyin": "wùhuì",
+      "quiz_th": "เข้าใจผิด",
+      "meaning_th": [
+        "เข้าใจผิด",
+        "ความเข้าใจผิด"
+      ],
+      "meaning_en": [
+        "to misunderstand",
+        "misunderstanding"
+      ],
+      "part_of_speech": [
+        "verb",
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-负责",
+      "hanzi": "负责",
+      "pinyin": "fùzé",
+      "quiz_th": "รับผิดชอบ",
+      "meaning_th": [
+        "รับผิดชอบ",
+        "มีความรับผิดชอบ"
+      ],
+      "meaning_en": [
+        "to be responsible for",
+        "conscientious"
+      ],
+      "part_of_speech": [
+        "verb",
+        "adjective"
+      ]
+    },
+    {
+      "id": "aux-责任",
+      "hanzi": "责任",
+      "pinyin": "zérèn",
+      "quiz_th": "ความรับผิดชอบ",
+      "meaning_th": [
+        "ความรับผิดชอบ"
+      ],
+      "meaning_en": [
+        "responsibility",
+        "duty"
+      ],
+      "part_of_speech": [
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-质量",
+      "hanzi": "质量",
+      "pinyin": "zhìliàng",
+      "quiz_th": "คุณภาพ",
+      "meaning_th": [
+        "คุณภาพ",
+        "มวล"
+      ],
+      "meaning_en": [
+        "quality",
+        "mass"
+      ],
+      "part_of_speech": [
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-跳",
+      "hanzi": "跳",
+      "pinyin": "tiào",
+      "quiz_th": "กระโดด",
+      "meaning_th": [
+        "กระโดด",
+        "เต้น"
+      ],
+      "meaning_en": [
+        "to jump",
+        "to leap"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-辨别",
+      "hanzi": "辨别",
+      "pinyin": "biànbié",
+      "quiz_th": "แยกแยะ",
+      "meaning_th": [
+        "แยกแยะ จำแนก"
+      ],
+      "meaning_en": [
+        "to distinguish",
+        "to differentiate"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-辫子",
+      "hanzi": "辫子",
+      "pinyin": "biànzi",
+      "quiz_th": "ผมเปีย",
+      "meaning_th": [
+        "ผมเปีย"
+      ],
+      "meaning_en": [
+        "braid",
+        "pigtail"
+      ],
+      "part_of_speech": [
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-适合",
+      "hanzi": "适合",
+      "pinyin": "shìhé",
+      "quiz_th": "เหมาะกับ",
+      "meaning_th": [
+        "เหมาะกับ"
+      ],
+      "meaning_en": [
+        "to fit",
+        "to suit"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-遍",
+      "hanzi": "遍",
+      "pinyin": "biàn",
+      "quiz_th": "รอบ, เที่ยว",
+      "meaning_th": [
+        "ลักษณนามบอกจำนวนรอบที่ทำซ้ำตั้งแต่ต้นจนจบ"
+      ],
+      "meaning_en": [
+        "measure word for times (from beginning to end)"
+      ],
+      "part_of_speech": [
+        "measure word"
+      ]
+    },
+    {
+      "id": "aux-采用",
+      "hanzi": "采用",
+      "pinyin": "cǎiyòng",
+      "quiz_th": "นำมาใช้",
+      "meaning_th": [
+        "นำมาใช้ (วิธีการ เทคโนโลยี ข้อเสนอ)"
+      ],
+      "meaning_en": [
+        "to adopt",
+        "to use"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-重点",
+      "hanzi": "重点",
+      "pinyin": "zhòngdiǎn",
+      "quiz_th": "จุดสำคัญ",
+      "meaning_th": [
+        "จุดสำคัญ ประเด็นหลัก"
+      ],
+      "meaning_en": [
+        "key point",
+        "emphasis"
+      ],
+      "part_of_speech": [
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-重要",
+      "hanzi": "重要",
+      "pinyin": "zhòngyào",
+      "quiz_th": "สำคัญ",
+      "meaning_th": [
+        "สำคัญ"
+      ],
+      "meaning_en": [
+        "important"
+      ],
+      "part_of_speech": [
+        "adjective"
+      ]
+    },
+    {
+      "id": "aux-闻名",
+      "hanzi": "闻名",
+      "pinyin": "wénmíng",
+      "quiz_th": "มีชื่อเสียง",
+      "meaning_th": [
+        "มีชื่อเสียง เลื่องชื่อ"
+      ],
+      "meaning_en": [
+        "well-known",
+        "famous"
+      ],
+      "part_of_speech": [
+        "adjective"
+      ]
+    },
+    {
+      "id": "aux-防止",
+      "hanzi": "防止",
+      "pinyin": "fángzhǐ",
+      "quiz_th": "ป้องกัน",
+      "meaning_th": [
+        "ป้องกันไม่ให้เกิด"
+      ],
+      "meaning_en": [
+        "to prevent",
+        "to guard against"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-阿姨",
+      "hanzi": "阿姨",
+      "pinyin": "āyí",
+      "quiz_th": "น้า, ป้า",
+      "meaning_th": [
+        "น้า ป้า (พี่สาว/น้องสาวของแม่)",
+        "คำเรียกผู้หญิงวัยแม่",
+        "แม่บ้าน"
+      ],
+      "meaning_en": [
+        "aunt (mother's sister)",
+        "auntie"
+      ],
+      "part_of_speech": [
+        "noun"
+      ]
+    },
+    {
+      "id": "aux-降低",
+      "hanzi": "降低",
+      "pinyin": "jiàngdī",
+      "quiz_th": "ลดลง",
+      "meaning_th": [
+        "ลด (ระดับ ราคา มาตรฐาน)"
+      ],
+      "meaning_en": [
+        "to lower",
+        "to reduce"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-预定",
+      "hanzi": "预定",
+      "pinyin": "yùdìng",
+      "quiz_th": "กำหนดล่วงหน้า",
+      "meaning_th": [
+        "กำหนดไว้ล่วงหน้า"
+      ],
+      "meaning_en": [
+        "to schedule in advance",
+        "to fix in advance"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-预约",
+      "hanzi": "预约",
+      "pinyin": "yùyuē",
+      "quiz_th": "นัดหมายล่วงหน้า",
+      "meaning_th": [
+        "นัดหมายล่วงหน้า จองคิว"
+      ],
+      "meaning_en": [
+        "to make an appointment",
+        "to book"
+      ],
+      "part_of_speech": [
+        "verb"
+      ]
+    },
+    {
+      "id": "aux-马上",
+      "hanzi": "马上",
+      "pinyin": "mǎshàng",
+      "quiz_th": "เดี๋ยวนี้",
+      "meaning_th": [
+        "ทันที",
+        "อีกไม่นาน"
+      ],
+      "meaning_en": [
+        "at once",
+        "right away",
+        "soon"
+      ],
+      "part_of_speech": [
+        "adverb"
+      ]
+    },
+    {
+      "id": "aux-骄傲",
+      "hanzi": "骄傲",
+      "pinyin": "jiāo'ào",
+      "quiz_th": "ภูมิใจ, หยิ่ง",
+      "meaning_th": [
+        "ภาคภูมิใจ",
+        "หยิ่งยโส"
+      ],
+      "meaning_en": [
+        "proud",
+        "arrogant"
+      ],
+      "part_of_speech": [
+        "adjective"
+      ]
+    }
+  ]
+}

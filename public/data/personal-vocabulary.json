@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-11-29",
+  "vocabulary": [],
+  "confusionGroups": [
+    {
+      "id": "personal-001",
+      "words": ["偶尔", "偶然"],
+      "reason": "User requested vocabulary comparison",
+      "priority": 10,
+      "source": "ChatGPT",
+      "explanation_th": {
+        "偶尔": "เป็นครั้งคราว เน้นความถี่",
+        "偶然": "โดยบังเอิญ เน้นความไม่ตั้งใจ"
+      }
+    }
+  ]
+}

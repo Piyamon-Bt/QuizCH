@@ -1,0 +1,287 @@
+{
+ "generatedAt": "2026-11-29T08:50:24+00:00",
+ "sources": {
+  "primary": "HSK 5 生词.pdf",
+  "supplementary": "vocabulary_band5.pdf"
+ },
+ "hsk5": {
+  "extracted_entries": 1300,
+  "max_no": 1300,
+  "missing_numbers": [],
+  "repeated_numbers": [],
+  "unique_headwords": 1300,
+  "duplicate_entries_within_file": 0,
+  "duplicate_headwords": [],
+  "entries_with_traditional": 749,
+  "entries_with_thai": 1299,
+  "example_sentences": 4689
+ },
+ "band5": {
+  "extracted_entries": 1071,
+  "max_no": 1071,
+  "missing_numbers": [],
+  "repeated_numbers": [],
+  "unique_headwords": 1067,
+  "duplicate_entries_within_file": 4,
+  "duplicate_headwords": {
+   "编辑": [
+    35,
+    36
+   ],
+   "品": [
+    558,
+    559
+   ],
+   "扇": [
+    644,
+    645
+   ],
+   "吐": [
+    772,
+    773
+   ]
+  },
+  "headwords_with_annotations_removed": 10
+ },
+ "merge": {
+  "overlapping_headwords": 204,
+  "supplementary_words_added": 863,
+  "formula": "unique HSK5 + unique BAND5 − overlap",
+  "formula_result": 2163,
+  "final_unique_vocabulary": 2163,
+  "every_extracted_entry_accounted_for": true,
+  "words_with_multiple_pronunciations": 2,
+  "polyphonic_words": [
+   {
+    "hanzi": "吐",
+    "readings": [
+     "tǔ",
+     "tù"
+    ],
+    "sources": [
+     "HSK5",
+     "BAND5"
+    ]
+   },
+   {
+    "hanzi": "扇",
+    "readings": [
+     "shān",
+     "shàn"
+    ],
+    "sources": [
+     "BAND5"
+    ]
+   }
+  ],
+  "merge_decisions": {
+   "neutral_tone_variant": 1,
+   "tone_sandhi_variant": 4,
+   "additional_reading": 2,
+   "invalid_band_pinyin_ignored": 1,
+   "manual_override": 3
+  },
+  "decision_details": [
+   {
+    "type": "neutral_tone_variant",
+    "hanzi": "编辑",
+    "kept": "biānjí",
+    "band": "biānji"
+   },
+   {
+    "type": "tone_sandhi_variant",
+    "hanzi": "不耐烦",
+    "kept": "bùnàifán",
+    "band": "búnàifán"
+   },
+   {
+    "type": "tone_sandhi_variant",
+    "hanzi": "不得了",
+    "kept": "bùdéliǎo",
+    "band": "búdéliǎo"
+   },
+   {
+    "type": "additional_reading",
+    "hanzi": "扇",
+    "primary": "shān",
+    "added": "shàn",
+    "from": "BAND5"
+   },
+   {
+    "type": "additional_reading",
+    "hanzi": "吐",
+    "primary": "tǔ",
+    "added": "tù",
+    "from": "BAND5"
+   },
+   {
+    "type": "tone_sandhi_variant",
+    "hanzi": "一辈子",
+    "kept": "yībèizi",
+    "band": "yíbèizi"
+   },
+   {
+    "type": "tone_sandhi_variant",
+    "hanzi": "一旦",
+    "kept": "yīdàn",
+    "band": "yídàn"
+   },
+   {
+    "type": "invalid_band_pinyin_ignored",
+    "hanzi": "元旦",
+    "band": "uándàn",
+    "kept": "yuándàn"
+   },
+   {
+    "type": "manual_override",
+    "hanzi": "差点儿",
+    "fields": [
+     "pinyin",
+     "notes"
+    ]
+   },
+   {
+    "type": "manual_override",
+    "hanzi": "吐",
+    "fields": [
+     "quiz_th"
+    ]
+   },
+   {
+    "type": "manual_override",
+    "hanzi": "纪录",
+    "fields": [
+     "examples",
+     "notes"
+    ]
+   }
+  ]
+ },
+ "translation_status": {
+  "words_missing_thai": 0,
+  "band_only_words_missing_thai": 0,
+  "band_only_words_with_generated_thai": 863,
+  "examples_total": 4689,
+  "examples_with_thai": 4689,
+  "examples_with_pinyin": 4689,
+  "words_without_examples": 0
+ },
+ "blocking_problems": [],
+ "manual_review": {
+  "count": 12,
+  "by_type": {
+   "hsk_placeholder_example": 1,
+   "invalid_band_pinyin_ignored": 1,
+   "band_headword_normalized": 10
+  },
+  "items": [
+   {
+    "type": "hsk_placeholder_example",
+    "hanzi": "纪录",
+    "no": 450
+   },
+   {
+    "type": "invalid_band_pinyin_ignored",
+    "hanzi": "元旦",
+    "band": "uándàn",
+    "kept": "yuándàn"
+   },
+   {
+    "type": "band_headword_normalized",
+    "raw": "差（一）点儿",
+    "hanzi": "差点儿",
+    "no": 87,
+    "pos": [],
+    "homograph": null
+   },
+   {
+    "type": "band_headword_normalized",
+    "raw": "称²（动）",
+    "hanzi": "称",
+    "no": 101,
+    "pos": [
+     "verb"
+    ],
+    "homograph": 2
+   },
+   {
+    "type": "band_headword_normalized",
+    "raw": "打（介）",
+    "hanzi": "打",
+    "no": 153,
+    "pos": [
+     "preposition"
+    ],
+    "homograph": null
+   },
+   {
+    "type": "band_headword_normalized",
+    "raw": "封（动）",
+    "hanzi": "封",
+    "no": 246,
+    "pos": [
+     "verb"
+    ],
+    "homograph": null
+   },
+   {
+    "type": "band_headword_normalized",
+    "raw": "怪（动）",
+    "hanzi": "怪",
+    "no": 295,
+    "pos": [
+     "verb"
+    ],
+    "homograph": null
+   },
+   {
+    "type": "band_headword_normalized",
+    "raw": "刻（动）",
+    "hanzi": "刻",
+    "no": 441,
+    "pos": [
+     "verb"
+    ],
+    "homograph": null
+   },
+   {
+    "type": "band_headword_normalized",
+    "raw": "牛（形）",
+    "hanzi": "牛",
+    "no": 530,
+    "pos": [
+     "adjective"
+    ],
+    "homograph": null
+   },
+   {
+    "type": "band_headword_normalized",
+    "raw": "品（工艺品）",
+    "hanzi": "品",
+    "no": 559,
+    "pos": [],
+    "homograph": null
+   },
+   {
+    "type": "band_headword_normalized",
+    "raw": "签（动）",
+    "hanzi": "签",
+    "no": 579,
+    "pos": [
+     "verb"
+    ],
+    "homograph": null
+   },
+   {
+    "type": "band_headword_normalized",
+    "raw": "一下儿（副）",
+    "hanzi": "一下儿",
+    "no": 893,
+    "pos": [
+     "adverb"
+    ],
+    "homograph": null
+   }
+  ]
+ }
+}

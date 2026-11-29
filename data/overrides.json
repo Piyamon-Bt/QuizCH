@@ -1,0 +1,45 @@
+{
+ "_comment": "Manual corrections applied last by merge_vocabulary.py. Keys are headwords; values patch entry fields (id is never changed). reading_patches patches one reading by pinyin.",
+ "差点儿": {
+  "pinyin": "chàdiǎnr",
+  "notes": [
+   "BAND5 lists the pinyin as chā（yì）diǎnr; standard reading is chà(yì)diǎnr. Variant: 差一点儿."
+  ]
+ },
+ "吐": {
+  "quiz_th": "บ้วน คาย (ออกจากปาก)",
+  "reading_patches": {
+   "tǔ": {
+    "quiz_th": "บ้วน คาย (ออกจากปาก)"
+   },
+   "tù": {
+    "meaning_th": [
+     "อาเจียน",
+     "สำรอก",
+     "คายคืน (ของที่ได้มาโดยมิชอบ)"
+    ],
+    "quiz_th": "อาเจียน",
+    "thai_generated": true
+   }
+  }
+ },
+ "纪录": {
+  "examples": [
+   {
+    "chinese": "她打破了女子百米的世界纪录。",
+    "thai": "เธอทำลายสถิติโลกวิ่ง 100 เมตรหญิง",
+    "thai_generated": true,
+    "example_generated": true
+   },
+   {
+    "chinese": "这次比赛创造了新的纪录。",
+    "thai": "การแข่งขันครั้งนี้สร้างสถิติใหม่ขึ้น",
+    "thai_generated": true,
+    "example_generated": true
+   }
+  ],
+  "notes": [
+   "HSK5 source lists this only as a variant of 记录; meaning and examples were added."
+  ]
+ }
+}

@@ -1,0 +1,10 @@
+node_modules
+dist
+.venv
+__pycache__
+*.pyc
+.DS_Store
+# third-party source PDFs: keep local, do not publish
+source-pdfs/
+data/intermediate/
+data/batches/

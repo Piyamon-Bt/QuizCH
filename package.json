@@ -1,0 +1,38 @@
+{
+  "name": "hsk5-vocab-trainer",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "data:extract": ".venv/bin/python scripts/extract_vocabulary.py",
+    "data:merge": ".venv/bin/python scripts/merge_vocabulary.py",
+    "data:validate": ".venv/bin/python scripts/validate_vocabulary.py",
+    "data": "npm run data:extract && npm run data:merge && npm run data:validate",
+    "test:data": ".venv/bin/python scripts/test_pipeline.py",
+    "data:translations": ".venv/bin/python scripts/build_translations.py"
+  },
+  "dependencies": {
+    "framer-motion": "^11.18.2",
+    "lucide-react": "^0.460.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.30.6"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^20.19.43",
+    "@types/react": "^18.3.32",
+    "@types/react-dom": "^18.3.7",
+    "@vitejs/plugin-react": "^4.7.0",
+    "jsdom": "^25.0.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "~5.6.3",
+    "vite": "^5.4.21",
+    "vitest": "^2.1.9"
+  }
+}
