@@ -1,0 +1,701 @@
+{
+ "generatedAt": "2026-12-01T15:21:29+00:00",
+ "reference_validation": {
+  "files": {
+   "band1": {
+    "rows": 500,
+    "expected": 500,
+    "ok": true,
+    "problems": [],
+    "unique_headwords": 497,
+    "repeated_headwords_within_band": {
+     "地": 2,
+     "干": 2,
+     "还": 2
+    },
+    "rows_with_annotated_official_entry": 12
+   },
+   "band2": {
+    "rows": 772,
+    "expected": 772,
+    "ok": true,
+    "problems": [],
+    "unique_headwords": 764,
+    "repeated_headwords_within_band": {
+     "长": 2,
+     "倒": 2,
+     "得": 2,
+     "老": 2,
+     "面": 2,
+     "省": 2,
+     "实在": 2,
+     "头": 2
+    },
+    "rows_with_annotated_official_entry": 7
+   },
+   "band3": {
+    "rows": 973,
+    "expected": 973,
+    "ok": true,
+    "problems": [],
+    "unique_headwords": 966,
+    "repeated_headwords_within_band": {
+     "把": 2,
+     "背": 2,
+     "初": 2,
+     "调": 2,
+     "精神": 2,
+     "任": 2,
+     "为": 2
+    },
+    "rows_with_annotated_official_entry": 5
+   },
+   "band4": {
+    "rows": 1000,
+    "expected": 1000,
+    "ok": true,
+    "problems": [],
+    "unique_headwords": 995,
+    "repeated_headwords_within_band": {
+     "倒车": 2,
+     "划": 2,
+     "卷": 2,
+     "批": 2,
+     "挑": 2
+    },
+    "rows_with_annotated_official_entry": 0
+   },
+   "band5": {
+    "rows": 1071,
+    "expected": 1071,
+    "ok": true,
+    "problems": [],
+    "unique_headwords": 1067,
+    "repeated_headwords_within_band": {
+     "编辑": 2,
+     "品": 2,
+     "扇": 2,
+     "吐": 2
+    },
+    "rows_with_annotated_official_entry": 2
+   }
+  },
+  "problems": []
+ },
+ "dataset": "hsk3",
+ "bands": [
+  1,
+  2,
+  3
+ ],
+ "rows_total": 2245,
+ "expected_rows": 2245,
+ "unique_headwords": 2193,
+ "headwords_with_multiple_rows": {
+  "白": [
+   [
+    1,
+    "bái"
+   ],
+   [
+    3,
+    "bái"
+   ]
+  ],
+  "地": [
+   [
+    1,
+    "de"
+   ],
+   [
+    1,
+    "dì"
+   ]
+  ],
+  "等": [
+   [
+    1,
+    "děng"
+   ],
+   [
+    2,
+    "děng"
+   ]
+  ],
+  "对": [
+   [
+    1,
+    "duì"
+   ],
+   [
+    2,
+    "duì"
+   ]
+  ],
+  "多": [
+   [
+    1,
+    "duō"
+   ],
+   [
+    2,
+    "duō"
+   ]
+  ],
+  "分": [
+   [
+    1,
+    "fēn"
+   ],
+   [
+    2,
+    "fēn"
+   ]
+  ],
+  "干": [
+   [
+    1,
+    "gān"
+   ],
+   [
+    1,
+    "gàn"
+   ]
+  ],
+  "过": [
+   [
+    1,
+    "guò"
+   ],
+   [
+    2,
+    "guo"
+   ]
+  ],
+  "还": [
+   [
+    1,
+    "hái"
+   ],
+   [
+    1,
+    "huán"
+   ]
+  ],
+  "好": [
+   [
+    1,
+    "hǎo"
+   ],
+   [
+    2,
+    "hǎo"
+   ]
+  ],
+  "花": [
+   [
+    1,
+    "huā"
+   ],
+   [
+    2,
+    "huā"
+   ]
+  ],
+  "回": [
+   [
+    1,
+    "huí"
+   ],
+   [
+    2,
+    "huí"
+   ]
+  ],
+  "会": [
+   [
+    1,
+    "huì"
+   ],
+   [
+    2,
+    "huì"
+   ]
+  ],
+  "家": [
+   [
+    1,
+    "jiā"
+   ],
+   [
+    2,
+    "jiā"
+   ]
+  ],
+  "叫": [
+   [
+    1,
+    "jiào"
+   ],
+   [
+    3,
+    "jiào"
+   ]
+  ],
+  "老": [
+   [
+    1,
+    "lǎo"
+   ],
+   [
+    2,
+    "lǎo"
+   ],
+   [
+    2,
+    "lǎo"
+   ]
+  ],
+  "了": [
+   [
+    1,
+    "le"
+   ],
+   [
+    3,
+    "liǎo"
+   ]
+  ],
+  "两": [
+   [
+    1,
+    "liǎng"
+   ],
+   [
+    2,
+    "liǎng"
+   ]
+  ],
+  "毛": [
+   [
+    1,
+    "máo"
+   ],
+   [
+    3,
+    "máo"
+   ]
+  ],
+  "那": [
+   [
+    1,
+    "nà"
+   ],
+   [
+    2,
+    "nà"
+   ]
+  ],
+  "下": [
+   [
+    1,
+    "xià"
+   ],
+   [
+    2,
+    "xià"
+   ]
+  ],
+  "小": [
+   [
+    1,
+    "xiǎo"
+   ],
+   [
+    2,
+    "xiǎo"
+   ]
+  ],
+  "行": [
+   [
+    1,
+    "xíng"
+   ],
+   [
+    3,
+    "háng"
+   ]
+  ],
+  "一会儿": [
+   [
+    1,
+    "yīhuìr"
+   ],
+   [
+    2,
+    "yīhuìr"
+   ]
+  ],
+  "站": [
+   [
+    1,
+    "zhàn"
+   ],
+   [
+    2,
+    "zhàn"
+   ]
+  ],
+  "正": [
+   [
+    1,
+    "zhèng"
+   ],
+   [
+    3,
+    "zhèng"
+   ]
+  ],
+  "重": [
+   [
+    1,
+    "zhòng"
+   ],
+   [
+    3,
+    "chóng"
+   ]
+  ],
+  "背": [
+   [
+    2,
+    "bèi"
+   ],
+   [
+    3,
+    "bēi"
+   ],
+   [
+    3,
+    "bèi"
+   ]
+  ],
+  "长": [
+   [
+    2,
+    "cháng"
+   ],
+   [
+    2,
+    "zhǎng"
+   ]
+  ],
+  "倒": [
+   [
+    2,
+    "dǎo"
+   ],
+   [
+    2,
+    "dào"
+   ]
+  ],
+  "得": [
+   [
+    2,
+    "dé"
+   ],
+   [
+    2,
+    "de"
+   ]
+  ],
+  "过去": [
+   [
+    2,
+    "guòqù"
+   ],
+   [
+    3,
+    "guòqù"
+   ]
+  ],
+  "米": [
+   [
+    2,
+    "mǐ"
+   ],
+   [
+    3,
+    "mǐ"
+   ]
+  ],
+  "面": [
+   [
+    2,
+    "miàn"
+   ],
+   [
+    2,
+    "miàn"
+   ]
+  ],
+  "怕": [
+   [
+    2,
+    "pà"
+   ],
+   [
+    3,
+    "pà"
+   ]
+  ],
+  "排": [
+   [
+    2,
+    "pái"
+   ],
+   [
+    3,
+    "pái"
+   ]
+  ],
+  "生": [
+   [
+    2,
+    "shēng"
+   ],
+   [
+    3,
+    "shēng"
+   ]
+  ],
+  "省": [
+   [
+    2,
+    "shěng"
+   ],
+   [
+    2,
+    "shěng"
+   ]
+  ],
+  "实在": [
+   [
+    2,
+    "shízài"
+   ],
+   [
+    2,
+    "shízai"
+   ]
+  ],
+  "头": [
+   [
+    2,
+    "tóu"
+   ],
+   [
+    2,
+    "tou"
+   ],
+   [
+    3,
+    "tóu"
+   ]
+  ],
+  "为": [
+   [
+    2,
+    "wèi"
+   ],
+   [
+    3,
+    "wéi"
+   ],
+   [
+    3,
+    "wéi"
+   ]
+  ],
+  "信": [
+   [
+    2,
+    "xìn"
+   ],
+   [
+    3,
+    "xìn"
+   ]
+  ],
+  "只": [
+   [
+    2,
+    "zhǐ"
+   ],
+   [
+    3,
+    "zhī"
+   ]
+  ],
+  "把": [
+   [
+    3,
+    "bǎ"
+   ],
+   [
+    3,
+    "bǎ"
+   ]
+  ],
+  "初": [
+   [
+    3,
+    "chū"
+   ],
+   [
+    3,
+    "chū"
+   ]
+  ],
+  "调": [
+   [
+    3,
+    "diào"
+   ],
+   [
+    3,
+    "tiáo"
+   ]
+  ],
+  "精神": [
+   [
+    3,
+    "jīngshén"
+   ],
+   [
+    3,
+    "jīngshen"
+   ]
+  ],
+  "任": [
+   [
+    3,
+    "rèn"
+   ],
+   [
+    3,
+    "rèn"
+   ]
+  ]
+ },
+ "rows_per_band": {
+  "1": 500,
+  "2": 772,
+  "3": 973
+ },
+ "entries_missing_thai": [],
+ "rows_without_pos": [],
+ "manual_review": [
+  {
+   "hanzi": "分",
+   "source_id": "hsk30-b2-0164",
+   "issue": "flagged uncertain by enrichment",
+   "note": "Distinction between band-1 and band-2 rows is not given; band-1 treated as minute/divide, band-2 as score."
+  },
+  {
+   "hanzi": "干",
+   "source_id": "hsk30-b1-0111",
+   "issue": "traditional form differs",
+   "opencc": "幹",
+   "enrichment": "乾"
+  },
+  {
+   "hanzi": "好",
+   "source_id": "hsk30-b2-0214",
+   "issue": "flagged uncertain by enrichment",
+   "note": "Band-2 non-hào row sense inferred (OK / resultative 好, or intensifier 好+adj.)."
+  },
+  {
+   "hanzi": "老",
+   "source_id": "hsk30-b2-0339",
+   "issue": "flagged uncertain by enrichment",
+   "note": "band-2 row without note; interpreted as colloquial adverb 老 (always); could also be adjective sense"
+  },
+  {
+   "hanzi": "毛",
+   "source_id": "hsk30-b1-0231",
+   "issue": "flagged uncertain by enrichment",
+   "note": "band-1 row assumed to be the currency unit; band-3 assumed noun hair/fur"
+  },
+  {
+   "hanzi": "面",
+   "source_id": "hsk30-b2-0378",
+   "issue": "traditional form differs",
+   "opencc": "面",
+   "enrichment": "麵"
+  },
+  {
+   "hanzi": "为",
+   "source_id": "hsk30-b3-0752",
+   "issue": "flagged uncertain by enrichment",
+   "note": "Two wéi rows in Band 3; this one interpreted as formal copula/equals sense."
+  },
+  {
+   "hanzi": "只",
+   "source_id": "hsk30-b3-0905",
+   "issue": "traditional form differs",
+   "opencc": "只",
+   "enrichment": "隻"
+  },
+  {
+   "hanzi": "周",
+   "source_id": "hsk30-b2-0742",
+   "issue": "traditional form differs",
+   "opencc": "周",
+   "enrichment": "週"
+  },
+  {
+   "hanzi": "报道",
+   "source_id": "hsk30-b3-0026",
+   "issue": "traditional form differs",
+   "opencc": "報道",
+   "enrichment": "報導"
+  },
+  {
+   "hanzi": "公布",
+   "source_id": "hsk30-b3-0245",
+   "issue": "traditional form differs",
+   "opencc": "公佈",
+   "enrichment": "公布"
+  },
+  {
+   "hanzi": "尽量",
+   "source_id": "hsk30-b3-0372",
+   "issue": "traditional form differs",
+   "opencc": "儘量",
+   "enrichment": "盡量"
+  },
+  {
+   "hanzi": "念",
+   "source_id": "hsk30-b3-0514",
+   "issue": "traditional form differs",
+   "opencc": "念",
+   "enrichment": "唸"
+  },
+  {
+   "hanzi": "舞台",
+   "source_id": "hsk30-b3-0769",
+   "issue": "traditional form differs",
+   "opencc": "舞臺",
+   "enrichment": "舞台"
+  },
+  {
+   "hanzi": "钟",
+   "source_id": "hsk30-b3-0930",
+   "issue": "traditional form differs",
+   "opencc": "鍾",
+   "enrichment": "鐘"
+  }
+ ]
+}

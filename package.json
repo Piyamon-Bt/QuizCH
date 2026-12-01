@@ -18,6 +18,7 @@
     "data:hsk4": ".venv/bin/python scripts/build_hsk4.py build",
     "data:hsk4:validate": ".venv/bin/python scripts/build_hsk4.py validate",
     "audit:hsk5": ".venv/bin/python scripts/audit_hsk5.py",
+    "data:hsk3": ".venv/bin/python scripts/build_hsk4.py build --dataset hsk3",
     "data:hsk5v3": ".venv/bin/python scripts/build_hsk4.py build --dataset hsk5v3"
   },
   "dependencies": {

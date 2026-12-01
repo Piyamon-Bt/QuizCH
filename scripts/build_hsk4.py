@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Build the independent HSK 3.0 datasets (GF0025-2021):
+  hsk3    HSK 3 (3.0) = Bands 1–3   → public/data/hsk3/vocabulary.json     (build --dataset hsk3)
   hsk4    HSK 4 (3.0) = Bands 1–4   → public/data/hsk4/vocabulary.json
   hsk5v3  HSK 5 (3.0) = Bands 1–5   → public/data/hsk5v3/vocabulary.json   (build --dataset hsk5v3)
 
@@ -32,6 +33,8 @@ EXPECTED = {1: 500, 2: 772, 3: 973, 4: 1000, 5: 1071}
 ENRICH = ROOT / "data" / "translations" / "hsk4-enrichment.json"          # senses for Band 1–4 rows
 ENRICH_B5 = ROOT / "data" / "translations" / "hsk30-band5-enrichment.json"  # senses for Band 5 rows
 DATASET_CFG = {
+    "hsk3": {"bands": (1, 2, 3), "prefix": "hsk3-", "level": "HSK3",
+             "out": ROOT / "public" / "data" / "hsk3" / "vocabulary.json", "report": ROOT / "reports" / "hsk3-dataset-report.json"},
     "hsk4": {"bands": (1, 2, 3, 4), "prefix": "hsk4-", "level": "HSK4",
              "out": ROOT / "public" / "data" / "hsk4" / "vocabulary.json", "report": ROOT / "reports" / "hsk4-dataset-report.json"},
     "hsk5v3": {"bands": (1, 2, 3, 4, 5), "prefix": "hsk5v3-", "level": "HSK5-3.0",
