@@ -2,7 +2,9 @@ import { AnimatePresence, motion } from 'framer-motion';
 import { ChevronsLeft, Menu, Moon, Sun } from 'lucide-react';
 import { type ReactNode, useEffect, useState } from 'react';
 import { NavLink, useLocation } from 'react-router-dom';
+import { DATASETS } from '../../datasets';
 import { useAppStore } from '../../hooks/useAppStore';
+import { DatasetSelector } from './DatasetSelector';
 
 export const PAGES = [
   { to: '/', label: 'ภาพรวม', icon: '🏠', end: true },
@@ -20,7 +22,10 @@ function Sidebar({ onNavigate }: { onNavigate?(): void }) {
     <div className="thai flex h-full flex-col px-2 py-3 text-sm">
       <div className="mb-3 flex items-center gap-2 rounded-md px-2 py-1.5 font-medium">
         <span className="flex h-5 w-5 items-center justify-center rounded bg-ink text-[11px] text-bg han">词</span>
-        <span>HSK 5 Vocabulary</span>
+        <span>HSK Vocabulary</span>
+      </div>
+      <div className="mb-4 px-1">
+        <DatasetSelector />
       </div>
       <nav className="flex flex-col gap-px" aria-label="เมนูหลัก">
         {PAGES.map((p) => (
@@ -54,7 +59,7 @@ function Sidebar({ onNavigate }: { onNavigate?(): void }) {
 }
 
 export function Layout({ children }: { children: ReactNode }) {
-  const { storageWarning, dismissStorageWarning } = useAppStore();
+  const { storageWarning, dismissStorageWarning, activeDataset } = useAppStore();
   const [open, setOpen] = useState(false);
   const location = useLocation();
   useEffect(() => setOpen(false), [location.pathname]);
@@ -91,7 +96,7 @@ export function Layout({ children }: { children: ReactNode }) {
           <Menu size={17} />
         </button>
         <nav className="flex min-w-0 items-center gap-1 text-muted" aria-label="ตำแหน่งปัจจุบัน">
-          <span className="truncate">HSK 5</span>
+          <span className="truncate">{DATASETS[activeDataset].shortLabel}</span>
           <span>/</span>
           <span className="truncate text-ink">
             {current.icon} {current.label}

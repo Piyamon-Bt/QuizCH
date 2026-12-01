@@ -22,7 +22,7 @@ describe.skipIf(!ds)('generated vocabulary dataset', () => {
 
   it('accounts for every numbered source entry exactly once', () => {
     const refs = { HSK5: new Set<number>(), BAND5: new Set<number>() };
-    for (const v of vocab) for (const [src, nos] of Object.entries(v.source_refs ?? {})) for (const n of nos!) refs[src as 'HSK5' | 'BAND5'].add(n);
+    for (const v of vocab) for (const [src, nos] of Object.entries(v.source_refs ?? {})) for (const n of nos!) refs[src as "HSK5" | "BAND5"].add(Number(n));
     expect(refs.HSK5.size).toBe(1300);
     expect(refs.BAND5.size).toBe(1071);
   });

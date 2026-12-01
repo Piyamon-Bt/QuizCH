@@ -11,7 +11,7 @@ import { VsBankPage } from './pages/VsBankPage';
 import { WrongBankPage } from './pages/WrongBankPage';
 
 function Routed() {
-  const { index, loadError, state } = useAppStore();
+  const { index, loadError, state, activeDataset } = useAppStore();
   const location = useLocation();
   useTheme(state.preferences.theme);
   if (loadError)
@@ -32,7 +32,7 @@ function Routed() {
       <Route path="/" element={<DashboardPage />} />
       <Route path="/practice" element={<Navigate to="/quiz" replace />} />
       {/* key forces a fresh session when the mode or pool changes */}
-      <Route path="/quiz" element={<QuizPage key={location.key} />} />
+      <Route path="/quiz" element={<QuizPage key={`${location.key}-${activeDataset}`} />} />
       <Route path="/library" element={<LibraryPage />} />
       <Route path="/wrong" element={<WrongBankPage />} />
       <Route path="/vs" element={<VsBankPage />} />

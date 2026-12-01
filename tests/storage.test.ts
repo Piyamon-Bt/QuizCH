@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { STORAGE_KEY } from '../src/config';
 import { applyAnswer } from '../src/services/progressService';
 import {
+  createInitialPersisted,
   createInitialState,
   exportProgress,
   type KeyValueStore,
@@ -9,6 +10,9 @@ import {
   mergeStates,
   parseProgressImport,
   saveState,
+  V1_BACKUP_KEY,
+  viewOf,
+  withView,
 } from '../src/services/storageService';
 import {
   buildIndex,
@@ -31,15 +35,15 @@ describe('progress persistence', () => {
     const store = memoryStore();
     let s = createInitialState();
     s = applyAnswer(s, { wordId: id, selectedId: id, correct: true }).state;
-    expect(saveState(s, store)).toBe(true);
-    const loaded = loadState(store).state;
+    expect(saveState(withView(createInitialPersisted(), 'hsk5', s), store)).toBe(true);
+    const loaded = viewOf(loadState(store).state, 'hsk5');
     expect(loaded.progress[id].correctCount).toBe(1);
     expect(loaded.combo).toEqual({ current: 1, best: 1 });
   });
   it('recovers gracefully from corrupted data and backs it up', () => {
     const store = memoryStore({ [STORAGE_KEY]: '{not json' });
     const r = loadState(store);
-    expect(r.state).toEqual(createInitialState());
+    expect(r.state).toEqual(createInitialPersisted());
     expect(r.recoveredFromCorruption).toBeTruthy();
     expect(store.data[r.recoveredFromCorruption!]).toBe('{not json');
   });
@@ -47,7 +51,7 @@ describe('progress persistence', () => {
     const store = memoryStore({
       [STORAGE_KEY]: JSON.stringify({ schemaVersion: 1, progress: { [id]: { attempts: 3, correctCount: 'x', status: 'weird' }, bad: 5 }, combo: { current: 4 } }),
     });
-    const s = loadState(store).state;
+    const s = viewOf(loadState(store).state, 'hsk5');
     expect(s.progress[id].attempts).toBe(3);
     expect(s.progress[id].correctCount).toBe(0);
     expect(s.progress[id].status).toBe('new');
@@ -60,9 +64,19 @@ describe('progress persistence', () => {
 describe('progress export / import', () => {
   const s = applyAnswer(createInitialState(), { wordId: id, selectedId: 'vocab-偶然', correct: false }).state;
   it('exports and re-imports losslessly', () => {
-    const r = parseProgressImport(exportProgress(s));
+    const p = withView(createInitialPersisted(), 'hsk5', s);
+    const r = parseProgressImport(exportProgress(p));
     expect(r.ok).toBe(true);
-    if (r.ok) expect(r.state).toEqual(s);
+    if (r.ok) expect(r.state).toEqual(p);
+  });
+  it('imports an old v1 backup into the HSK 5 slot', () => {
+    const v1 = JSON.stringify({ kind: 'hsk5-trainer-progress', schemaVersion: 1, exportedAt: '2026-11-29', state: { ...s, schemaVersion: 1 } });
+    const r = parseProgressImport(v1);
+    expect(r.ok).toBe(true);
+    if (r.ok) {
+      expect(viewOf(r.state, 'hsk5').progress[id].wrongCount).toBe(1);
+      expect(Object.keys(r.state.datasets)).toEqual(['hsk5']);
+    }
   });
   it('rejects foreign files', () => {
     expect(parseProgressImport('{"hello":1}').ok).toBe(false);
@@ -136,5 +150,38 @@ describe('dataset updates', () => {
     expect(index.byId.get(id)?.hanzi).toBe('偶尔');
     expect(state.progress[index.byHanzi.get('偶尔')!.id].correctCount).toBe(1);
     expect(index.byHanzi.get('新词')!.id).toBe('vocab-新词');
+  });
+});
+
+describe('schema v2: independent datasets', () => {
+  it('migrates v1 LocalStorage into the HSK 5 slot without losing anything and keeps a backup', () => {
+    let v1 = createInitialState();
+    v1 = applyAnswer(v1, { wordId: id, selectedId: 'vocab-偶然', correct: false }).state;
+    v1 = applyAnswer(v1, { wordId: id, selectedId: id, correct: true }).state;
+    const raw = JSON.stringify({ ...v1, schemaVersion: 1 });
+    const store = memoryStore({ [STORAGE_KEY]: raw });
+    const r = loadState(store);
+    expect(r.migratedFromV1).toBe(V1_BACKUP_KEY);
+    expect(store.data[V1_BACKUP_KEY]).toBe(raw);
+    const view = viewOf(r.state, 'hsk5');
+    expect(view.progress[id]).toEqual(v1.progress[id]);
+    expect(view.wrongAnswers).toEqual(v1.wrongAnswers);
+    expect(view.combo).toEqual(v1.combo);
+    expect(view.daily).toEqual(v1.daily);
+    expect(r.state.activeDataset).toBe('hsk5');
+  });
+  it('keeps progress, combo and wrong answers separate per dataset (same Chinese word)', () => {
+    let p = createInitialPersisted();
+    const h5 = applyAnswer(viewOf(p, 'hsk5'), { wordId: 'vocab-爱好', selectedId: 'vocab-爱好', correct: true }).state;
+    p = withView(p, 'hsk5', h5);
+    const h4 = applyAnswer(viewOf(p, 'hsk4'), { wordId: 'hsk4-爱好', selectedId: 'hsk4-爱', correct: false }).state;
+    p = withView(p, 'hsk4', h4);
+    expect(viewOf(p, 'hsk5').combo.best).toBe(1);
+    expect(viewOf(p, 'hsk4').combo).toEqual({ current: 0, best: 0 });
+    expect(viewOf(p, 'hsk5').wrongAnswers).toEqual({});
+    expect(Object.keys(viewOf(p, 'hsk4').wrongAnswers)).toHaveLength(1);
+    expect(viewOf(p, 'hsk4').progress['vocab-爱好']).toBeUndefined();
+    // global data (personal groups, preferences, streak) is shared
+    expect(viewOf(p, 'hsk4').streak).toEqual(viewOf(p, 'hsk5').streak);
   });
 });

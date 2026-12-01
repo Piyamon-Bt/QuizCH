@@ -3,6 +3,7 @@ import type { AnswerOption, DistractorReason } from '../types/quiz';
 import type { VocabularyEntry } from '../types/vocabulary';
 import { pinyinBaseKey, pinyinSimilarity, pinyinToneKey } from '../utils/pinyin';
 import { defaultRng, type Rng, weightedSample } from '../utils/random';
+import { normalizePosList } from '../utils/pos';
 import { normalizeThai, sharedCharCount, thaiSimilarity } from '../utils/text';
 import { readingOf, resolveHanzi, type VocabularyIndex } from './vocabularyService';
 
@@ -116,6 +117,7 @@ export function collectCandidates(target: VocabularyEntry, ctx: DistractorContex
 
   // 4–6: similarity scan across the dataset
   const tr = readingOf(target);
+  const targetPos = normalizePosList(target.part_of_speech);
   for (const e of index.words) {
     if (e.hanzi === target.hanzi) continue;
     const meaningSim = Math.max(thaiSimilarity(e.quiz_th, tr.quiz_th), enOverlap(e.meaning_en, tr.meaning_en));
@@ -124,8 +126,9 @@ export function collectCandidates(target: VocabularyEntry, ctx: DistractorContex
     if (shared > 0 && e.hanzi.length > 1 === target.hanzi.length > 1) bump(e, TIER_WEIGHT['similar-character'] * shared, 'similar-character');
     const ps = pinyinSimilarity(e.pinyin, tr.pinyin);
     if (ps >= 0.6 || pinyinBaseKey(e.pinyin) === pinyinBaseKey(tr.pinyin)) bump(e, TIER_WEIGHT['similar-pinyin'] * ps, 'similar-pinyin');
-    const samePos = e.part_of_speech.some((x) => target.part_of_speech.includes(x));
+    const samePos = normalizePosList(e.part_of_speech).some((x) => targetPos.includes(x));
     if (samePos && e.category && e.category === target.category) bump(e, TIER_WEIGHT['same-category'], 'same-category');
+    else if (samePos) bump(e, TIER_WEIGHT['same-category'] * 0.4, 'same-category');
   }
   return out;
 }
@@ -156,8 +159,14 @@ export function selectDistractors(target: VocabularyEntry, correct: AnswerOption
   }));
 
   const chosen: AnswerOption[] = [];
-  // Sample generously, then validate in sampled order.
-  const ordered = weightedSample(candidates, Math.min(candidates.length, n * 8), rng);
+  // Respect the priority tiers: strong signals first, then similarity, then same POS/category.
+  // Weighted sampling *within* a tier keeps consecutive appearances varied.
+  const tierOfReason = (r: DistractorReason) =>
+    r === 'personal' || r === 'wrong-history' || r === 'confusion-group' ? 0 : r === 'same-category' || r === 'random' ? 2 : 1;
+  const ordered = [0, 1, 2].flatMap((t) => {
+    const inTier = candidates.filter((c) => tierOfReason(c.item.reason) === t);
+    return weightedSample(inTier, Math.min(inTier.length, n * 8), rng);
+  });
   for (const c of ordered) {
     if (chosen.length >= n) break;
     const opt = optionFor(c.entry, -1, c.reason);

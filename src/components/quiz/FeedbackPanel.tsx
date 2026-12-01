@@ -2,6 +2,7 @@ import { motion } from 'framer-motion';
 import { ArrowRight, BookmarkPlus } from 'lucide-react';
 import { useReadyStore } from '../../hooks/useAppStore';
 import { readingOf, resolveHanzi } from '../../services/vocabularyService';
+import { posLabelZh } from '../../utils/pos';
 import type { Grade } from '../../services/quizService';
 import type { Question } from '../../types/quiz';
 import type { ConfusionGroup, VocabularyEntry } from '../../types/vocabulary';
@@ -18,7 +19,7 @@ interface Props {
 export function FeedbackPanel({ question, entry, grade, showAllGroups, onNext }: Props) {
   const { index, state, addPersonalGroup } = useReadyStore();
   const reading = readingOf(entry, question.readingIndex);
-  const example = pickExample(entry, reading.pinyin);
+  const example = pickExample(entry, reading.pinyin, question.readingIndex);
   const groups = index.groupsByHanzi.get(entry.hanzi) ?? [];
   const shared = grade.correct ? [] : groups.filter((g) => g.words.includes(grade.selected.hanzi));
   const shownGroups = showAllGroups ? groups.slice(0, 3) : shared;
@@ -42,6 +43,11 @@ export function FeedbackPanel({ question, entry, grade, showAllGroups, onNext }:
         <SpeakButton text={entry.hanzi} />
       </div>
       <p className="thai mt-1 text-[15px]">{reading.meaning_th.join(' · ') || reading.quiz_th}</p>
+      {posLabelZh(question.readingIndex >= 0 ? entry.readings[question.readingIndex]?.part_of_speech ?? entry.part_of_speech : !!entry.bands && entry.readings.length > 1 ? entry.readings[0].part_of_speech : entry.part_of_speech) && (
+        <p className="han mt-1 text-xs text-muted">
+          {posLabelZh(question.readingIndex >= 0 ? entry.readings[question.readingIndex]?.part_of_speech ?? entry.part_of_speech : !!entry.bands && entry.readings.length > 1 ? entry.readings[0].part_of_speech : entry.part_of_speech)}
+        </p>
+      )}
       {reading.meaning_en.length > 0 && <p className="mt-0.5 text-xs text-muted">{reading.meaning_en.join('; ')}</p>}
 
       {example && (
@@ -112,7 +118,12 @@ function GroupExplanation({ group }: { group: ConfusionGroup }) {
   );
 }
 
-function pickExample(entry: VocabularyEntry, pinyin: string) {
+function pickExample(entry: VocabularyEntry, pinyin: string, readingIndex = -1) {
+  const sid = entry.readings[readingIndex >= 0 ? readingIndex : 0]?.source_id;
+  if (sid) {
+    const bySense = entry.examples.find((e) => (e as { source_id?: string }).source_id === sid);
+    if (bySense) return bySense;
+  }
   if (entry.readings.length > 1) {
     const syl = pinyin.toLowerCase();
     const match = entry.examples.find((e) => e.pinyin?.toLowerCase().includes(syl));

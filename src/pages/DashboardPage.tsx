@@ -1,7 +1,9 @@
 import { ArrowUpRight, ChevronDown, Maximize2, SlidersHorizontal } from 'lucide-react';
 import { type ReactNode, useMemo } from 'react';
 import { Link } from 'react-router-dom';
+import { DatasetSelector } from '../components/common/DatasetSelector';
 import { PageTitle } from '../components/common/PageTitle';
+import { DATASETS } from '../datasets';
 import { ProgressBar } from '../components/common/ProgressBar';
 import { AccuracyTrend, ActivityChart } from '../components/dashboard/ActivityChart';
 import { StatusDistribution } from '../components/dashboard/StatusDistribution';
@@ -37,7 +39,8 @@ function GalleryCard({ to, cover, icon, title }: { to: string; cover: ReactNode;
 }
 
 export function DashboardPage() {
-  const { state, index } = useReadyStore();
+  const { state, index, activeDataset } = useReadyStore();
+  const info = DATASETS[activeDataset];
   const stats = useMemo(() => computeStats(state, index), [state, index]);
   const total = stats.totalVocabulary + stats.personalWords;
   const remaining = total - stats.correctAtLeastOnce;
@@ -54,7 +57,9 @@ export function DashboardPage() {
 
   return (
     <div>
-      <PageTitle>HSK 5 Vocabulary</PageTitle>
+      <PageTitle aside={<div className="mt-3 flex flex-wrap items-center gap-3"><DatasetSelector compact /><span className="text-sm">{info.description} · ความคืบหน้าแยกกันในแต่ละชุด</span></div>}>
+        {info.label}
+      </PageTitle>
       <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_340px] lg:gap-14">
         {/* main column */}
         <div className="thai min-w-0">
@@ -63,7 +68,7 @@ export function DashboardPage() {
           </h2>
           <ul className="list-disc space-y-1 pl-6 text-[15px] marker:text-ink">
             <li>
-              คำศัพท์ทั้งหมด <b>{total.toLocaleString()}</b> คำ (HSK 5 และ Band 5 ไม่ซ้ำกัน)
+              คำศัพท์ทั้งหมด <b>{total.toLocaleString()}</b> คำ ({info.description})
             </li>
             <li>
               ตอบถูกแล้ว <b>{stats.correctAtLeastOnce.toLocaleString()}</b> คำ · เหลือ <b>{remaining.toLocaleString()}</b> คำ

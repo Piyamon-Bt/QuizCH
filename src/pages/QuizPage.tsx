@@ -6,6 +6,9 @@ import { ProgressBar } from '../components/common/ProgressBar';
 import { AnswerCard, type CardState } from '../components/quiz/AnswerCard';
 import { ComboBadge, MilestoneToast } from '../components/quiz/ComboBadge';
 import { FeedbackPanel } from '../components/quiz/FeedbackPanel';
+import { PosFilter } from '../components/quiz/PosFilter';
+import { normalizePosList, POS_LABEL, type PosCode } from '../utils/pos';
+import { DATASETS } from '../datasets';
 import { useReadyStore } from '../hooks/useAppStore';
 import { useKeyboard } from '../hooks/useKeyboard';
 import { buildQuestion, gradeAnswer, type Grade } from '../services/quizService';
@@ -18,7 +21,29 @@ export function QuizPage() {
   // The only practice mode: go through every word until each is answered correctly once,
   // then keep practising (due / wrong / confusable words weighted higher).
   // Confusable words appear as answer choices and their differences are explained after answering.
+  const [posFilter, setPosFilter] = useState<PosCode[]>([]);
+  const [bandFilter, setBandFilter] = useState<number[]>([]);
+  const datasetBands = DATASETS[store.activeDataset].bands;
   const [session, setSession] = useState<SessionState>(() => createSession('all'));
+  const posOf = useCallback((id: string) => {
+    const e = index.byId.get(id);
+    return e ? normalizePosList([...e.part_of_speech, ...e.readings.flatMap((r) => r.part_of_speech ?? [])]) : [];
+  }, [index]);
+  const posCounts = useMemo(() => {
+    const c: Partial<Record<PosCode, number>> = {};
+    for (const w of index.words) for (const p of posOf(w.id)) c[p] = (c[p] ?? 0) + 1;
+    return c;
+  }, [index, posOf]);
+  const matchIds = useCallback(
+    (pos: PosCode[], bands: number[]) =>
+      pos.length || bands.length
+        ? index.words
+            .filter((w) => (!pos.length || posOf(w.id).some((p) => pos.includes(p))) && (!bands.length || (w.bands ?? []).some((b) => bands.includes(b))))
+            .map((w) => w.id)
+        : null,
+    [index, posOf],
+  );
+  const pool = useMemo(() => matchIds(posFilter, bandFilter), [matchIds, posFilter, bandFilter]);
   const [question, setQuestion] = useState<Question | null>(null);
   const [grade, setGrade] = useState<Grade | null>(null);
   const [milestone, setMilestone] = useState<number | null>(null);
@@ -51,6 +76,20 @@ export function QuizPage() {
     // start once per mount
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
+
+  const restart = useCallback(
+    (pos: PosCode[], bands: number[]) => {
+      setPosFilter(pos);
+      setBandFilter(bands);
+      const s = createSession('all', { pool: matchIds(pos, bands) ?? undefined });
+      setSession(s);
+      setEmpty(false);
+      nextQuestion(s);
+    },
+    [matchIds, nextQuestion],
+  );
+  const changePos = useCallback((v: PosCode[]) => restart(v, bandFilter), [restart, bandFilter]);
+  const toggleBand = (b: number) => restart(posFilter, bandFilter.includes(b) ? bandFilter.filter((x) => x !== b) : [...bandFilter, b]);
 
   const select = useCallback(
     (i: number) => {
@@ -101,6 +140,38 @@ export function QuizPage() {
         </Link>
         <ComboBadge current={state.combo.current} best={state.combo.best} />
       </div>
+      <div className="mb-3 space-y-2">
+        {datasetBands.length > 0 && (
+          <div className="thai flex flex-wrap items-center gap-1.5" role="group" aria-label="ฝึกตาม Band">
+            <span className="mr-1 text-xs text-muted">Band:</span>
+            <button
+              className={`rounded px-2 py-0.5 text-xs ${bandFilter.length === 0 ? 'bg-primary text-on-primary' : 'bg-secondary text-ink hover:bg-n-gray-bg'}`}
+              aria-pressed={bandFilter.length === 0}
+              onClick={() => restart(posFilter, [])}
+            >
+              ทั้งหมด
+            </button>
+            {datasetBands.map((b) => (
+              <button
+                key={b}
+                className={`rounded px-2 py-0.5 text-xs ${bandFilter.includes(b) ? 'bg-primary text-on-primary' : 'bg-secondary text-ink hover:bg-n-gray-bg'}`}
+                aria-pressed={bandFilter.includes(b)}
+                onClick={() => toggleBand(b)}
+              >
+                Band {b}
+                <span className="ml-1 opacity-60">{index.words.filter((w) => w.bands?.includes(b)).length.toLocaleString()}</span>
+              </button>
+            ))}
+          </div>
+        )}
+        <PosFilter value={posFilter} counts={posCounts} onChange={changePos} />
+      </div>
+      {pool && (
+        <p className="thai mb-2 text-xs text-muted">
+          กำลังฝึกเฉพาะ {[...bandFilter.map((b) => `Band ${b}`), ...posFilter.map((p) => POS_LABEL[p].zh)].join(' · ')} ({pool.length.toLocaleString()} คำ · ตอบถูกแล้ว{' '}
+          {pool.filter((id) => (state.progress[id]?.correctCount ?? 0) > 0).length.toLocaleString()})
+        </p>
+      )}
       <section className="card thai p-4 sm:p-5" aria-label="ความคืบหน้า">
         <div className="flex flex-wrap items-end justify-between gap-x-6 gap-y-3">
           <div>

@@ -11,7 +11,8 @@ import {
   previewPersonalImport,
   validatePersonalFile,
 } from '../services/vocabularyService';
-import type { AppState, ThemePreference } from '../types/progress';
+import { DATASETS, isDatasetId } from '../datasets';
+import type { PersistedState, ThemePreference } from '../types/progress';
 import type { PersonalVocabularyFile } from '../types/vocabulary';
 import { localDate } from '../utils/date';
 
@@ -20,7 +21,7 @@ export function DataPage() {
   const { state, index, dataset } = store;
   const [message, setMessage] = useState<{ ok: boolean; text: string } | null>(null);
   const [personalPreview, setPersonalPreview] = useState<{ file: PersonalVocabularyFile; preview: ImportPreview; warnings: string[] } | null>(null);
-  const [progressImport, setProgressImport] = useState<AppState | null>(null);
+  const [progressImport, setProgressImport] = useState<PersistedState | null>(null);
   const [confirmReset, setConfirmReset] = useState(false);
   const personalInput = useRef<HTMLInputElement>(null);
   const progressInput = useRef<HTMLInputElement>(null);
@@ -68,7 +69,7 @@ export function DataPage() {
         <h2 className="heading-chip bg-n-blue-bg">💾 สำรอง / กู้คืนความคืบหน้า</h2>
         <p className="text-sm text-muted">ฝึกไปแล้ว {learnedWords.toLocaleString()} คำ · คอมโบสูงสุด {state.combo.best} · บันทึก {Object.keys(state.daily).length} วัน</p>
         <div className="flex flex-wrap gap-2">
-          <button className="btn-primary" onClick={() => downloadJson(`hsk5-progress-${localDate()}.json`, exportProgress(state))}>
+          <button className="btn-primary" onClick={() => downloadJson(`hsk5-progress-${localDate()}.json`, exportProgress(store.persisted))}>
             <Download size={16} /> ส่งออกความคืบหน้า
           </button>
           <button className="btn-ghost" onClick={() => progressInput.current?.click()}>
@@ -166,8 +167,11 @@ export function DataPage() {
       >
         {progressImport && (
           <p>
-            ไฟล์นี้มีความคืบหน้า {Object.values(progressImport.progress).filter((p) => p.attempts > 0).length.toLocaleString()} คำ บันทึก{' '}
-            {Object.keys(progressImport.daily).length} วัน · “รวม” จะเก็บข้อมูลล่าสุดของแต่ละคำจากทั้งสองฝั่ง · “แทนที่” จะลบข้อมูลในเบราว์เซอร์นี้
+            ไฟล์นี้มีความคืบหน้า{' '}
+            {Object.entries(progressImport.datasets)
+              .map(([id, d]) => `${isDatasetId(id) ? DATASETS[id].shortLabel : id}: ${Object.values(d.progress).filter((p) => p.attempts > 0).length.toLocaleString()} คำ`)
+              .join(' · ') || 'ว่าง'}{' '}
+            · “รวม” จะเก็บข้อมูลล่าสุดของแต่ละคำจากทั้งสองฝั่ง · “แทนที่” จะลบข้อมูลในเบราว์เซอร์นี้ (ไฟล์สำรองรุ่นเก่าจะถูกนำเข้าเป็น HSK 5)
           </p>
         )}
       </Modal>

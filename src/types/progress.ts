@@ -80,9 +80,29 @@ export interface AppState {
   recentQuestions: RecentQuestion[];
 }
 
+/** Per-dataset learning data: everything that must stay independent between HSK 4 and HSK 5. */
+export interface DatasetProgress {
+  progress: Record<string, WordProgress>;
+  wrongAnswers: Record<string, WrongAnswerRecord>;
+  combo: ComboState;
+  daily: Record<string, DailyStats>;
+  recentQuestions: RecentQuestion[];
+}
+
+/** What is stored in LocalStorage (schema v2). `AppState` is the per-dataset *view* the services work on. */
+export interface PersistedState {
+  schemaVersion: number;
+  activeDataset: string;
+  datasets: Record<string, DatasetProgress>;
+  streak: StreakState;
+  preferences: Preferences;
+  importedVocabulary: VocabularyEntry[];
+  personalGroups: ConfusionGroup[];
+}
+
 export interface ProgressExportFile {
   kind: 'hsk5-trainer-progress';
   schemaVersion: number;
   exportedAt: string;
-  state: AppState;
+  state: PersistedState | AppState;
 }

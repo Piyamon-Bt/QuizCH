@@ -1,5 +1,6 @@
 import { LEARNING_CONFIG, STORAGE_KEY, STORAGE_SCHEMA_VERSION } from '../config';
-import type { AppState, Preferences, ProgressExportFile, WordProgress } from '../types/progress';
+import { DEFAULT_DATASET, isDatasetId } from '../datasets';
+import type { AppState, DatasetProgress, PersistedState, Preferences, ProgressExportFile, WordProgress } from '../types/progress';
 
 /** Minimal Storage interface so tests can inject an in-memory store. */
 export interface KeyValueStore {
@@ -33,9 +34,11 @@ export function createInitialState(): AppState {
 }
 
 export interface LoadResult {
-  state: AppState;
+  state: PersistedState;
   /** set when stored data could not be read; the raw value is backed up under this key */
   recoveredFromCorruption?: string;
+  /** set when a schema-v1 (single dataset) store was upgraded; the original is kept under this key */
+  migratedFromV1?: string;
 }
 
 const isObj = (v: unknown): v is Record<string, unknown> => typeof v === 'object' && v !== null && !Array.isArray(v);
@@ -56,7 +59,7 @@ function sanitizeWordProgress(id: string, raw: unknown): WordProgress | null {
     masteryLevel: Math.max(0, Math.min(5, num(raw.masteryLevel))),
     status: status === 'learning' || status === 'reviewing' || status === 'mastered' ? status : 'new',
     confusedWith: isObj(raw.confusedWith)
-      ? Object.fromEntries(Object.entries(raw.confusedWith).filter(([, v]) => typeof v === 'number')) as Record<string, number>
+      ? (Object.fromEntries(Object.entries(raw.confusedWith).filter(([, v]) => typeof v === 'number')) as Record<string, number>)
       : {},
     correctDays: Array.isArray(raw.correctDays) ? raw.correctDays.filter((d): d is string => typeof d === 'string') : [],
     lastWrongAt: str(raw.lastWrongAt),
@@ -66,8 +69,8 @@ function sanitizeWordProgress(id: string, raw: unknown): WordProgress | null {
 }
 
 /**
- * Bring any stored/imported object up to the current schema, filling defaults and
- * discarding malformed parts instead of failing the whole load.
+ * Clean one per-dataset *view* (the v1 shape), filling defaults and discarding malformed
+ * parts instead of failing the whole load.
  */
 export function sanitizeState(raw: unknown): AppState {
   const base = createInitialState();
@@ -109,13 +112,27 @@ function migrate(raw: Record<string, unknown>): Record<string, unknown> {
   return cur;
 }
 
+export const V1_BACKUP_KEY = `${STORAGE_KEY}:v1-backup`;
+
 export function loadState(store: KeyValueStore | null = safeLocalStorage()): LoadResult {
-  if (!store) return { state: createInitialState() };
+  if (!store) return { state: createInitialPersisted() };
   let raw: string | null = null;
   try {
     raw = store.getItem(STORAGE_KEY);
-    if (!raw) return { state: createInitialState() };
-    return { state: sanitizeState(JSON.parse(raw)) };
+    if (!raw) return { state: createInitialPersisted() };
+    const parsed = JSON.parse(raw);
+    const isV1 = !isObj(parsed) || !isObj(parsed.datasets);
+    const state = sanitizePersisted(parsed);
+    if (isV1 && raw) {
+      // keep the untouched v1 data as a safety copy (only the first time)
+      try {
+        if (!store.getItem(V1_BACKUP_KEY)) store.setItem(V1_BACKUP_KEY, raw);
+      } catch {
+        /* ignore quota errors – the migrated state is still saved */
+      }
+      return { state, migratedFromV1: V1_BACKUP_KEY };
+    }
+    return { state };
   } catch {
     const backupKey = `${STORAGE_KEY}:corrupted:${Date.now()}`;
     try {
@@ -123,11 +140,11 @@ export function loadState(store: KeyValueStore | null = safeLocalStorage()): Loa
     } catch {
       /* storage full – nothing more we can do */
     }
-    return { state: createInitialState(), recoveredFromCorruption: backupKey };
+    return { state: createInitialPersisted(), recoveredFromCorruption: backupKey };
   }
 }
 
-export function saveState(state: AppState, store: KeyValueStore | null = safeLocalStorage()): boolean {
+export function saveState(state: PersistedState, store: KeyValueStore | null = safeLocalStorage()): boolean {
   if (!store) return false;
   try {
     store.setItem(STORAGE_KEY, JSON.stringify(state));
@@ -149,7 +166,7 @@ export function safeLocalStorage(): KeyValueStore | null {
   }
 }
 
-export function exportProgress(state: AppState, now = new Date()): string {
+export function exportProgress(state: PersistedState, now = new Date()): string {
   const file: ProgressExportFile = {
     kind: 'hsk5-trainer-progress',
     schemaVersion: STORAGE_SCHEMA_VERSION,
@@ -159,8 +176,9 @@ export function exportProgress(state: AppState, now = new Date()): string {
   return JSON.stringify(file, null, 1);
 }
 
-export type ImportResult = { ok: true; state: AppState } | { ok: false; error: string };
+export type ImportResult = { ok: true; state: PersistedState } | { ok: false; error: string };
 
+/** Accepts v2 backups and older v1 (HSK 5 only) backups, which are imported into the HSK 5 slot. */
 export function parseProgressImport(text: string): ImportResult {
   let data: unknown;
   try {
@@ -174,7 +192,94 @@ export function parseProgressImport(text: string): ImportResult {
   if (num(data.schemaVersion, 0) > STORAGE_SCHEMA_VERSION) {
     return { ok: false, error: 'ไฟล์นี้มาจากแอปเวอร์ชันที่ใหม่กว่า' };
   }
-  return { ok: true, state: sanitizeState(data.state) };
+  return { ok: true, state: sanitizePersisted(data.state) };
+}
+
+// --------------------------------------------------------------------------- //
+// Schema v2: per-dataset progress
+// --------------------------------------------------------------------------- //
+export function emptyDatasetProgress(): DatasetProgress {
+  return { progress: {}, wrongAnswers: {}, combo: { current: 0, best: 0 }, daily: {}, recentQuestions: [] };
+}
+
+export function createInitialPersisted(): PersistedState {
+  return {
+    schemaVersion: STORAGE_SCHEMA_VERSION,
+    activeDataset: DEFAULT_DATASET,
+    datasets: {},
+    streak: { current: 0, best: 0, lastActiveDate: null },
+    preferences: { ...DEFAULT_PREFERENCES },
+    importedVocabulary: [],
+    personalGroups: [],
+  };
+}
+
+function sliceOf(view: AppState): DatasetProgress {
+  return { progress: view.progress, wrongAnswers: view.wrongAnswers, combo: view.combo, daily: view.daily, recentQuestions: view.recentQuestions };
+}
+
+/**
+ * Upgrade/clean any stored object. v1 data (one implicit dataset) becomes the HSK 5 slot,
+ * so existing progress, IDs and history are preserved exactly.
+ */
+export function sanitizePersisted(raw: unknown): PersistedState {
+  const base = createInitialPersisted();
+  if (!isObj(raw)) return base;
+  if (!isObj(raw.datasets)) {
+    const v1 = sanitizeState(raw);
+    return { ...base, activeDataset: 'hsk5', datasets: { hsk5: sliceOf(v1) }, streak: v1.streak, preferences: v1.preferences,
+      importedVocabulary: v1.importedVocabulary, personalGroups: v1.personalGroups };
+  }
+  const globals = sanitizeState({ ...raw, progress: {}, wrongAnswers: {}, combo: {}, daily: {}, recentQuestions: [] });
+  const datasets: Record<string, DatasetProgress> = {};
+  for (const [id, slice] of Object.entries(raw.datasets)) {
+    if (!isDatasetId(id) || !isObj(slice)) continue;
+    datasets[id] = sliceOf(sanitizeState({ ...slice, schemaVersion: 1 }));
+  }
+  return {
+    schemaVersion: STORAGE_SCHEMA_VERSION,
+    activeDataset: isDatasetId(raw.activeDataset) ? raw.activeDataset : DEFAULT_DATASET,
+    datasets,
+    streak: globals.streak,
+    preferences: globals.preferences,
+    importedVocabulary: globals.importedVocabulary,
+    personalGroups: globals.personalGroups,
+  };
+}
+
+/** The AppState the learning services operate on, for one dataset. */
+export function viewOf(state: PersistedState, dataset: string = state.activeDataset): AppState {
+  const slice = state.datasets[dataset] ?? emptyDatasetProgress();
+  return {
+    schemaVersion: STORAGE_SCHEMA_VERSION,
+    ...slice,
+    streak: state.streak,
+    preferences: state.preferences,
+    importedVocabulary: state.importedVocabulary,
+    personalGroups: state.personalGroups,
+  };
+}
+
+/** Write a modified view back into its dataset slot (other datasets untouched). */
+export function withView(state: PersistedState, dataset: string, view: AppState): PersistedState {
+  return {
+    ...state,
+    datasets: { ...state.datasets, [dataset]: sliceOf(view) },
+    streak: view.streak,
+    preferences: view.preferences,
+    importedVocabulary: view.importedVocabulary,
+    personalGroups: view.personalGroups,
+  };
+}
+
+export function mergePersisted(current: PersistedState, incoming: PersistedState): PersistedState {
+  let out = { ...current };
+  const ids = new Set([...Object.keys(current.datasets), ...Object.keys(incoming.datasets)]);
+  for (const id of ids) {
+    const merged = mergeStates(viewOf(out, id), viewOf(incoming, id));
+    out = withView(out, id, merged);
+  }
+  return out;
 }
 
 /**

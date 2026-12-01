@@ -4,12 +4,14 @@ import { useReadyStore } from '../../hooks/useAppStore';
 import { computeStatus } from '../../services/progressService';
 import type { VocabularyEntry } from '../../types/vocabulary';
 import { formatThaiDate } from '../../utils/date';
+import { posLabelZh } from '../../utils/pos';
 import { SpeakButton } from '../common/SpeakButton';
 import { StatusBadge } from '../common/StatusBadge';
 import { highlight } from '../quiz/FeedbackPanel';
 
-const SOURCE_LABEL: Record<string, string> = { HSK5: 'HSK 5', BAND5: 'Band 5', PERSONAL: 'ส่วนตัว' };
-const SOURCE_TAG: Record<string, string> = { HSK5: 'bg-n-yellow-bg text-n-yellow', BAND5: 'bg-n-purple-bg text-n-purple', PERSONAL: 'bg-n-pink-bg text-n-pink' };
+const SOURCE_LABEL: Record<string, string> = { HSK5: 'HSK 5', BAND5: 'Band 5', HSK30: 'HSK 3.0', PERSONAL: 'ส่วนตัว' };
+const SOURCE_TAG: Record<string, string> = { HSK5: 'bg-n-yellow-bg text-n-yellow', BAND5: 'bg-n-purple-bg text-n-purple', HSK30: 'bg-n-blue-bg text-n-blue', PERSONAL: 'bg-n-pink-bg text-n-pink' };
+const BAND_TAG = ['', 'bg-n-green-bg text-n-green', 'bg-n-blue-bg text-n-blue', 'bg-n-purple-bg text-n-purple', 'bg-n-orange-bg text-n-orange', 'bg-n-red-bg text-n-red'];
 
 interface Props {
   entry: VocabularyEntry;
@@ -44,7 +46,8 @@ export function WordCard({ entry, selected, onToggleSelect, onCompare }: Props) 
               {entry.readings.length > 1 ? entry.readings.map((r) => r.pinyin).join(' / ') : entry.pinyin}
             </span>
           </div>
-          <p className="thai mt-0.5 text-sm">{entry.quiz_th}</p>
+          {posLabelZh(entry.part_of_speech) && <p className="han mt-0.5 text-xs text-muted">{posLabelZh(entry.part_of_speech)}</p>}
+          <p className="thai mt-0.5 text-sm">{entry.readings.length > 1 && !!entry.bands ? entry.readings.map((r) => r.quiz_th).join(' / ') : entry.quiz_th}</p>
         </button>
         <div className="flex shrink-0 items-center">
           <SpeakButton text={entry.hanzi} />
@@ -61,6 +64,9 @@ export function WordCard({ entry, selected, onToggleSelect, onCompare }: Props) 
       </div>
       <div className="thai mt-2 flex flex-wrap items-center gap-1.5 pl-7 text-xs">
         <StatusBadge status={status} />
+        {(entry.bands ?? []).map((b) => (
+          <span key={`b${b}`} className={`tag ${BAND_TAG[b] ?? 'bg-n-gray-bg text-n-gray'}`}>Band {b}</span>
+        ))}
         {entry.sources.map((s) => (
           <span key={s} className={`tag ${SOURCE_TAG[s] ?? "bg-n-gray-bg text-n-gray"}`}>{SOURCE_LABEL[s] ?? s}</span>
         ))}
@@ -71,9 +77,11 @@ export function WordCard({ entry, selected, onToggleSelect, onCompare }: Props) 
       {open && (
         <div className="thai mt-3 space-y-3 border-t border-line pt-3 pl-7 text-sm">
           {entry.readings.length > 1 ? (
-            entry.readings.map((r) => (
-              <p key={r.pinyin}>
-                <b className="text-muted">{r.pinyin}</b> — {r.meaning_th.join(' · ')}
+            entry.readings.map((r, i) => (
+              <p key={r.source_id ?? `${r.pinyin}-${i}`}>
+                <b className="text-muted">{r.pinyin}</b>
+                {r.band && <span className="tag ml-1.5 bg-n-gray-bg text-n-gray">Band {r.band}</span>}
+                {posLabelZh(r.part_of_speech) && <span className="han ml-1.5 text-xs text-muted">{posLabelZh(r.part_of_speech)}</span>} — {r.meaning_th.join(' · ')}
                 {r.meaning_en.length > 0 && <span className="block text-xs text-muted">{r.meaning_en.join('; ')}</span>}
               </p>
             ))
