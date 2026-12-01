@@ -5,7 +5,8 @@ It quizzes with four-option multiple choice (pinyin + Thai meaning), schedules r
 spaced repetition, and learns which words you confuse so that those words come up as
 distractors more often.
 
-- **Three independent datasets** (switch in the sidebar; each keeps its own progress, combo, review schedule and Wrong Answer Bank):
+- **Four independent datasets** (switch in the sidebar; each keeps its own progress, combo, review schedule and Wrong Answer Bank):
+  - **HSK 3 (3.0)** — HSK 3.0 Bands 1–3: 2,245 official rows = 2,193 headwords (same enrichment as HSK 4).
   - **HSK 4 (3.0)** — HSK 3.0 Bands 1–4 (GF0025-2021): 3,245 official rows = 3,166 headwords, with band, pinyin, Thai/English meaning, part of speech, traditional form and examples.
   - **HSK 5 (3.0)** — HSK 3.0 Bands 1–5 (cumulative): 4,316 official rows = 4,223 headwords. Bands 1–4 reuse the HSK 4 enrichment; Band 5 rows have their own enrichment (`data/translations/hsk30-band5-enrichment.json`).
   - **HSK 5 (Existing Dataset)** — 2,163 headwords: 1,300 from `HSK 5 生词.pdf` (primary) + 1,067 from `vocabulary_band5.pdf` (204 shared). **Read-only** pending the audit in `HSK5_VOCABULARY_AUDIT.md`.
@@ -127,6 +128,7 @@ Reference CSVs live in `data/reference/hsk30/` (`hsk30-band1.csv` … `hsk30-ban
 
 ```bash
 npm run data:hsk4:validate   # row counts 500/772/973/1000/1071, ids, bands, empty cells
+npm run data:hsk3            # → public/data/hsk3/vocabulary.json + reports/hsk3-dataset-report.json
 npm run data:hsk4            # → public/data/hsk4/vocabulary.json + reports/hsk4-dataset-report.json
 npm run data:hsk5v3          # → public/data/hsk5v3/vocabulary.json + reports/hsk5v3-dataset-report.json
 ```

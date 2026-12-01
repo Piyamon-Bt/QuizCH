@@ -123,3 +123,10 @@ The existing HSK 5 dataset is unchanged; the checksums still match the baseline.
 - **Data files:** IDs are `hsk5v3-…`, the file is `public/data/hsk5v3/vocabulary.json`, and progress is kept separately.
 - **App:** the dataset selector now shows three choices, and the quiz has Band 1–5 filters.
 - **Tests:** `npm test` has 63 tests, all passing. Every HSK 5 (3.0) word builds a single-answer question. `npm run build` passes.
+
+## Update 2026-12-01 — HSK 3 (3.0) added
+
+- New separate dataset **HSK 3 (3.0)** = Bands 1–3: 2,245 rows → 2,193 headwords (497 / 764 / 966 per band), IDs `hsk3-…`, file `public/data/hsk3/vocabulary.json`, own progress.
+- Content reuses the HSK 4 (3.0) enrichment (no new translations); 15 manual-review items in `reports/hsk3-dataset-report.json` (subset of the HSK 4 list).
+- Dataset selector now has four choices; quiz shows Band 1–3 filters.
+- `npm test`: 66 passing; `npm run build` passing; HSK 5 checksums unchanged.

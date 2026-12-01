@@ -148,3 +148,39 @@ describe.skipIf(!hsk5v3)('HSK 5 (3.0) dataset', () => {
     }
   }, 240_000);
 });
+
+const hsk3 = realDataset('hsk3');
+describe.skipIf(!hsk3)('HSK 3 (3.0) dataset', () => {
+  const vocab = hsk3!.vocabulary;
+  const rows: Array<{ band?: number }> = vocab.flatMap((v) => (v.readings.length ? v.readings.map((r) => ({ band: r.band })) : [{ band: v.band }]));
+
+  it('contains all 2,245 reference rows from Bands 1–3 (2,193 headwords)', () => {
+    expect(rows).toHaveLength(2245);
+    expect(vocab).toHaveLength(2193);
+    expect([1, 2, 3].map((b) => rows.filter((r) => r.band === b).length)).toEqual([500, 772, 973]);
+    expect(rows.some((r) => (r.band ?? 0) > 3)).toBe(false);
+  });
+
+  it('has its own IDs and Thai/POS for every row', () => {
+    for (const v of vocab) {
+      expect(v.id).toBe(`hsk3-${v.hanzi}`);
+      expect(v.quiz_th, v.hanzi).toBeTruthy();
+      for (const r of v.readings) {
+        expect(r.part_of_speech!.length, `${v.hanzi} ${r.source_id}`).toBeGreaterThan(0);
+        expect(r.quiz_th, `${v.hanzi} ${r.source_id}`).toBeTruthy();
+      }
+    }
+  });
+
+  it('produces valid single-answer questions for every word', () => {
+    const state = createInitialState();
+    const index = buildIndex(hsk3!, state);
+    const rng = seededRng(33);
+    for (const e of index.words) {
+      const q = buildQuestion(e, { index, state, rng });
+      expect(countCorrectOptions(q, e), e.hanzi).toBe(1);
+      const keys = q.options.flatMap((o) => o.meanings.map((m) => m.replace(/\s/g, '')));
+      expect(new Set(keys).size, e.hanzi).toBe(keys.length);
+    }
+  }, 240_000);
+});

@@ -60,7 +60,7 @@ export function fixtureIndex(state = createInitialState(), ds = dataset()) {
 }
 
 /** The real generated dataset (skips gracefully if the data pipeline has not been run). */
-export function realDataset(id: 'hsk5' | 'hsk4' | 'hsk5v3' = 'hsk5'): Dataset | null {
+export function realDataset(id: 'hsk5' | 'hsk3' | 'hsk4' | 'hsk5v3' = 'hsk5'): Dataset | null {
   const dir = resolve(__dirname, '../public/data');
   const file = id === 'hsk5' ? 'vocabulary.json' : `${id}/vocabulary.json`;
   if (!existsSync(resolve(dir, file))) return null;
