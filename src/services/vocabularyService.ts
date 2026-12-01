@@ -1,4 +1,5 @@
 import { PERSONAL_SCHEMA_VERSION } from '../config';
+import { DATASETS, type DatasetId } from '../datasets';
 import type { AppState } from '../types/progress';
 import type {
   AuxiliaryWordsFile,
@@ -11,6 +12,7 @@ import type {
 } from '../types/vocabulary';
 
 export interface Dataset {
+  id: DatasetId;
   vocabulary: VocabularyEntry[];
   auxiliary: VocabularyEntry[];
   groups: ConfusionGroup[];
@@ -45,15 +47,16 @@ const defaultFetcher: Fetcher = async (path) => {
   return res.json();
 };
 
-export async function loadDataset(fetcher: Fetcher = defaultFetcher): Promise<Dataset> {
+export async function loadDataset(id: DatasetId = 'hsk5', fetcher: Fetcher = defaultFetcher): Promise<Dataset> {
   const [vocab, groups, personal, aux, meta] = await Promise.all([
-    fetcher('/data/vocabulary.json') as Promise<VocabularyFile>,
+    fetcher(DATASETS[id].file) as Promise<VocabularyFile>,
     fetcher('/data/confusion-groups.json').catch(() => ({ schemaVersion: 1, groups: [] })) as Promise<ConfusionGroupsFile>,
     fetcher('/data/personal-vocabulary.json').catch(() => emptyPersonal()) as Promise<PersonalVocabularyFile>,
     fetcher('/data/auxiliary-words.json').catch(() => ({ schemaVersion: 1, words: [] })) as Promise<AuxiliaryWordsFile>,
-    fetcher('/data/metadata.json').catch(() => null) as Promise<Metadata | null>,
+    (id === 'hsk5' ? fetcher('/data/metadata.json').catch(() => null) : Promise.resolve(null)) as Promise<Metadata | null>,
   ]);
   return {
+    id,
     vocabulary: vocab.vocabulary,
     auxiliary: aux.words.map((w) => normalizeEntry({ ...w, auxiliary: true }, 'aux')),
     groups: groups.groups,
@@ -263,5 +266,7 @@ export function readingOf(e: VocabularyEntry, readingIndex = -1): { pinyin: stri
     const r = e.readings[readingIndex];
     return { pinyin: r.pinyin, quiz_th: r.quiz_th || r.meaning_th[0] || e.quiz_th, meaning_th: r.meaning_th, meaning_en: r.meaning_en };
   }
+  // HSK 3.0 entries keep one sense per official row; without a chosen sense, show the first
+  if (e.bands && e.readings.length > 1) return readingOf(e, 0);
   return { pinyin: e.pinyin, quiz_th: e.quiz_th, meaning_th: e.meaning_th, meaning_en: e.meaning_en };
 }

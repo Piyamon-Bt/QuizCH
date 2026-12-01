@@ -14,7 +14,11 @@
     "data:validate": ".venv/bin/python scripts/validate_vocabulary.py",
     "data": "npm run data:extract && npm run data:merge && npm run data:validate",
     "test:data": ".venv/bin/python scripts/test_pipeline.py",
-    "data:translations": ".venv/bin/python scripts/build_translations.py"
+    "data:translations": ".venv/bin/python scripts/build_translations.py",
+    "data:hsk4": ".venv/bin/python scripts/build_hsk4.py build",
+    "data:hsk4:validate": ".venv/bin/python scripts/build_hsk4.py validate",
+    "audit:hsk5": ".venv/bin/python scripts/audit_hsk5.py",
+    "data:hsk5v3": ".venv/bin/python scripts/build_hsk4.py build --dataset hsk5v3"
   },
   "dependencies": {
     "framer-motion": "^11.18.2",

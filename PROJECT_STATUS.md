@@ -76,3 +76,50 @@ Web Speech API (zh-CN) audio after each answer, and a mobile bottom navigation b
 - **Deploy:** push to GitHub and import the repository into Vercel.
 - **Review content:** have a Chinese teacher spot-check the generated Thai, especially the Band-5-only words and the short quiz meanings for words with many senses.
 - **Grow your VS list:** add personal groups as you study. The app also learns from every wrong answer.
+
+---
+
+## Update 2026-12-01 — HSK 4 (3.0), part of speech, HSK 5 audit
+
+### Reference CSV validation
+| File | Rows | Expected | Unique headwords | Status |
+|---|---:|---:|---:|---|
+| hsk30-band1.csv | 500 | 500 | 497 | ✅ |
+| hsk30-band2.csv | 772 | 772 | 764 | ✅ |
+| hsk30-band3.csv | 973 | 973 | 966 | ✅ |
+| hsk30-band4.csv | 1,000 | 1,000 | 995 | ✅ |
+| hsk30-band5.csv | 1,071 | 1,071 | 1,067 | ✅ |
+
+### HSK 4 (3.0) — implemented
+- 3,245 rows (Bands 1–4) → 3,166 unique headwords; 72 headwords have several rows (readings/senses), all kept with their band.
+- Every row has Thai, English, part of speech and traditional form; every headword has ≥2 examples with pinyin and Thai.
+- Manual review: 41 items (29 traditional-form disagreements with OpenCC, 12 senses flagged uncertain) — `reports/hsk4-dataset-report.json`.
+- Separate dataset file (`public/data/hsk4/vocabulary.json`), separate IDs (`hsk4-…`), separate progress.
+
+### App
+- Dataset selector (sidebar, overview, library). Storage schema v2 with per-dataset progress; v1 data migrated into HSK 5 with a backup copy.
+- Part-of-speech taxonomy (15 classes), labels in the library and after answering, multi-select POS practice on the quiz page,
+  library filters for dataset, band, POS, status, previously incorrect and bookmarked.
+- Distractors: priority tiers are now sampled in order (personal / wrong history / confusion groups → similarity → same POS/category).
+
+### HSK 5 — audit only, awaiting approval
+- `HSK5_VOCABULARY_AUDIT.md`: matches **neither** list exactly — all 1,067 Band 5 headwords present + 1,096 HSK 2.0 words;
+  vs cumulative Bands 1–5: 1,845 matched, 2,378 missing (Bands 1–4), 318 additional.
+- 50 pronunciation differences (10 genuine extra readings, 5 tone differences, 20 neutral-tone, 15 sandhi notation), 9 headwords with a reference reading not in HSK 5.
+- POS proposal for all 2,163 entries (145 need review) in `reports/hsk5-pos-proposal.csv` — **not applied**.
+- HSK 5 files are byte-identical to the baseline (`data/reference/hsk5-baseline.sha256`, enforced by tests).
+
+### Tests
+- `npm test`: 59 passing (incl. every HSK 4 and HSK 5 word builds a single-answer question with no repeated meanings, v1→v2 migration, dataset independence, HSK 5 checksum).
+- `npm run build`: passing.
+
+## Update 2026-12-01 — HSK 5 (3.0) added
+
+The existing HSK 5 dataset is unchanged; the checksums still match the baseline. A new, separate dataset, **HSK 5 (3.0)**, was added. It covers cumulative Bands 1–5 from the HSK 3.0 CSVs.
+
+- **Size:** 4,316 rows, giving 4,223 unique headwords. Per band: 497 / 764 / 966 / 995 / 1,067.
+- **Content:** Bands 1–4 reuse the HSK 4 (3.0) enrichment. Band 5 is new (`data/translations/hsk30-band5-enrichment.json`, 1,067 headwords / 1,071 senses). Every row has Thai, English, part of speech and the traditional form. No row is missing Thai.
+- **Manual review:** 52 items, listed in `reports/hsk5v3-dataset-report.json`. These include uncertain POS for 加上, 加以, 尽可能, 决不, 可 and 年前. Two more are worth checking: 牛 as "awesome" (Band 5), and the Band 5 senses of 刻 ("to carve") and 落 (là).
+- **Data files:** IDs are `hsk5v3-…`, the file is `public/data/hsk5v3/vocabulary.json`, and progress is kept separately.
+- **App:** the dataset selector now shows three choices, and the quiz has Band 1–5 filters.
+- **Tests:** `npm test` has 63 tests, all passing. Every HSK 5 (3.0) word builds a single-answer question. `npm run build` passes.

@@ -1,3 +1,4 @@
 pymupdf>=1.24
 pypinyin>=0.51
 jieba>=0.42
+opencc-python-reimplemented>=0.1.7

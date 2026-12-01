@@ -1,4 +1,4 @@
-export type SourceId = 'HSK5' | 'BAND5' | 'PERSONAL';
+export type SourceId = 'HSK5' | 'BAND5' | 'HSK30' | 'PERSONAL';
 
 export interface ExampleSentence {
   chinese: string;
@@ -16,6 +16,14 @@ export interface Reading {
   source: SourceId;
   source_no?: number;
   thai_generated?: boolean;
+  /** HSK 3.0 datasets: per-reading/sense data */
+  source_id?: string;
+  band?: number;
+  part_of_speech?: string[];
+  pos_uncertain?: boolean;
+  traditional?: string | null;
+  official_entry?: string;
+  official_pinyin?: string;
 }
 
 export interface VocabularyEntry {
@@ -32,7 +40,8 @@ export interface VocabularyEntry {
   level: string;
   sources: SourceId[];
   primary_source: SourceId;
-  source_refs?: Partial<Record<SourceId, number[]>>;
+  /** HSK5/BAND5: entry numbers; HSK30: CSV row ids (e.g. "hsk30-b1-0001") */
+  source_refs?: Partial<Record<SourceId, Array<number | string>>>;
   tags: string[];
   examples: ExampleSentence[];
   /** non-empty only for polyphonic headwords; the first item is the primary reading */
@@ -42,6 +51,11 @@ export interface VocabularyEntry {
   thai_generated?: boolean;
   /** auxiliary words are distractor/comparison partners and never counted as official vocabulary */
   auxiliary?: boolean;
+  /** dataset the entry belongs to (absent for the original HSK 5 file) */
+  dataset?: string;
+  /** lowest official HSK 3.0 band, and every band the headword appears in */
+  band?: number;
+  bands?: number[];
 }
 
 export type ConfusionType = 'semantic' | 'visual' | 'phonetic' | 'collocation' | 'personal';
@@ -71,6 +85,8 @@ export interface AuxiliaryWordsFile {
 
 export interface VocabularyFile {
   schemaVersion: number;
+  dataset?: string;
+  rowCount?: number;
   count: number;
   vocabulary: VocabularyEntry[];
 }

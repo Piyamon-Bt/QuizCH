@@ -21,5 +21,5 @@ export const LEARNING_CONFIG = {
 } as const;
 
 export const STORAGE_KEY = 'hsk5-trainer:state';
-export const STORAGE_SCHEMA_VERSION = 1;
+export const STORAGE_SCHEMA_VERSION = 2;
 export const PERSONAL_SCHEMA_VERSION = 1;

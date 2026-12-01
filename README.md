@@ -5,7 +5,10 @@ It quizzes with four-option multiple choice (pinyin + Thai meaning), schedules r
 spaced repetition, and learns which words you confuse so that those words come up as
 distractors more often.
 
-- **2,163 unique headwords**: 1,300 from `HSK 5 生词.pdf` (primary source) and 1,067 from `vocabulary_band5.pdf`, with 204 in both.
+- **Three independent datasets** (switch in the sidebar; each keeps its own progress, combo, review schedule and Wrong Answer Bank):
+  - **HSK 4 (3.0)** — HSK 3.0 Bands 1–4 (GF0025-2021): 3,245 official rows = 3,166 headwords, with band, pinyin, Thai/English meaning, part of speech, traditional form and examples.
+  - **HSK 5 (3.0)** — HSK 3.0 Bands 1–5 (cumulative): 4,316 official rows = 4,223 headwords. Bands 1–4 reuse the HSK 4 enrichment; Band 5 rows have their own enrichment (`data/translations/hsk30-band5-enrichment.json`).
+  - **HSK 5 (Existing Dataset)** — 2,163 headwords: 1,300 from `HSK 5 生词.pdf` (primary) + 1,067 from `vocabulary_band5.pdf` (204 shared). **Read-only** pending the audit in `HSK5_VOCABULARY_AUDIT.md`.
 - Static frontend: React + TypeScript + Vite + Tailwind CSS. No backend, no database, no paid API.
 - Progress is saved in the browser's LocalStorage. Back it up with Export/Import (see below).
 
@@ -117,6 +120,48 @@ If stored data is ever corrupted, the app starts with fresh progress and keeps t
 data under a `hsk5-trainer:state:corrupted:<timestamp>` key, so it can be recovered by hand.
 
 ---
+
+## HSK 4 (3.0) dataset
+
+Reference CSVs live in `data/reference/hsk30/` (`hsk30-band1.csv` … `hsk30-band5.csv`).
+
+```bash
+npm run data:hsk4:validate   # row counts 500/772/973/1000/1071, ids, bands, empty cells
+npm run data:hsk4            # → public/data/hsk4/vocabulary.json + reports/hsk4-dataset-report.json
+npm run data:hsk5v3          # → public/data/hsk5v3/vocabulary.json + reports/hsk5v3-dataset-report.json
+```
+
+- One entry per normalised headword (`hsk4-<hanzi>`); every CSV row is kept as a sense in `readings`
+  with its own `band`, `source_id`, pinyin, Thai/English meaning and part of speech (e.g. 好 hǎo B1 / hǎo B2 / hào B4).
+- Annotated official entries are preserved: alternatives (`爸爸|爸` → variants), usage notes (`家（科学家）`), optional
+  syllables (`有（一）些`), homograph numbers (`称1`) and patterns (`…极了`).
+- Thai/English/POS/examples come from `data/translations/hsk4-enrichment.json` (generated, marked `thai_generated`);
+  uncertain senses and traditional-form disagreements with OpenCC are listed in `reports/hsk4-dataset-report.json`.
+- To regenerate the enrichment batches: `.venv/bin/python scripts/build_hsk4.py batches`, fill `data/batches/hsk4/out/`, check with
+  `scripts/check_hsk4_batch.py Hxx`, then fold them into `hsk4-enrichment.json`.
+
+## Part of speech
+
+15 classes (`src/utils/pos.ts`): 名词 noun · 动词 verb · 形容词 adjective · 副词 adverb · 代词 pronoun · 介词 preposition ·
+连词 conjunction · 量词 measure word · 数词 numeral · 助词 particle · 叹词 interjection · 拟声词 onomatopoeia · 成语 idiom ·
+固定短语 fixed expression · 其他 other. Words can have several; HSK 3.0 entries store POS per sense. Older HSK 5 labels
+(`phrase`, `auxiliary verb`) are mapped for display only. The quiz page can practise selected classes; labels are shown
+after answering so they don't give the answer away.
+
+## HSK 5 audit (approval required)
+
+```bash
+npm run audit:hsk5   # read-only; writes HSK5_VOCABULARY_AUDIT.md, reports/hsk5-audit.json, reports/hsk5-pos-proposal.csv
+```
+
+The HSK 5 files are protected by `data/reference/hsk5-baseline.sha256` (checked by the test suite). Do **not** run
+`npm run data:merge` / `data:validate` until HSK 5 changes are approved — they regenerate those files.
+
+## Progress storage (schema v2)
+
+LocalStorage holds one slot per dataset (`datasets.hsk5`, `datasets.hsk4`) plus shared preferences, streak and personal
+vocabulary. Data saved by the earlier single-dataset version is migrated automatically into the HSK 5 slot (IDs unchanged)
+and the original is kept under `hsk5-trainer:state:v1-backup`. Old backup files can still be imported (into HSK 5).
 
 ## Regenerating the dataset
 

@@ -52,7 +52,7 @@ export const GROUPS: ConfusionGroup[] = [
 export const AUX: VocabularyEntry[] = [normalizeEntry({ hanzi: '竟然', pinyin: 'jìngrán', quiz_th: 'คาดไม่ถึงเลยว่า' }, 'aux')];
 
 export function dataset(extra: Partial<Dataset> = {}): Dataset {
-  return { vocabulary: WORDS, auxiliary: AUX, groups: GROUPS, bundledPersonal: emptyPersonal(), metadata: null, ...extra };
+  return { id: 'hsk5', vocabulary: WORDS, auxiliary: AUX, groups: GROUPS, bundledPersonal: emptyPersonal(), metadata: null, ...extra };
 }
 
 export function fixtureIndex(state = createInitialState(), ds = dataset()) {
@@ -60,13 +60,14 @@ export function fixtureIndex(state = createInitialState(), ds = dataset()) {
 }
 
 /** The real generated dataset (skips gracefully if the data pipeline has not been run). */
-export function realDataset(): Dataset | null {
+export function realDataset(id: 'hsk5' | 'hsk4' | 'hsk5v3' = 'hsk5'): Dataset | null {
   const dir = resolve(__dirname, '../public/data');
-  if (!existsSync(resolve(dir, 'vocabulary.json'))) return null;
+  const file = id === 'hsk5' ? 'vocabulary.json' : `${id}/vocabulary.json`;
+  if (!existsSync(resolve(dir, file))) return null;
   const read = (f: string) => JSON.parse(readFileSync(resolve(dir, f), 'utf8'));
   const groups = existsSync(resolve(dir, 'confusion-groups.json')) ? read('confusion-groups.json').groups : [];
   const aux = existsSync(resolve(dir, 'auxiliary-words.json'))
     ? read('auxiliary-words.json').words.map((w: VocabularyEntry) => normalizeEntry({ ...w }, 'aux'))
     : [];
-  return { vocabulary: read('vocabulary.json').vocabulary, auxiliary: aux, groups, bundledPersonal: read('personal-vocabulary.json'), metadata: read('metadata.json') };
+  return { id, vocabulary: read(file).vocabulary, auxiliary: aux, groups, bundledPersonal: read('personal-vocabulary.json'), metadata: id === 'hsk5' ? read('metadata.json') : null };
 }

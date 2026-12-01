@@ -1,0 +1,1340 @@
+{
+ "generatedAt": "2026-12-01T15:10:41+00:00",
+ "reference_validation": {
+  "files": {
+   "band1": {
+    "rows": 500,
+    "expected": 500,
+    "ok": true,
+    "problems": [],
+    "unique_headwords": 497,
+    "repeated_headwords_within_band": {
+     "地": 2,
+     "干": 2,
+     "还": 2
+    },
+    "rows_with_annotated_official_entry": 12
+   },
+   "band2": {
+    "rows": 772,
+    "expected": 772,
+    "ok": true,
+    "problems": [],
+    "unique_headwords": 764,
+    "repeated_headwords_within_band": {
+     "长": 2,
+     "倒": 2,
+     "得": 2,
+     "老": 2,
+     "面": 2,
+     "省": 2,
+     "实在": 2,
+     "头": 2
+    },
+    "rows_with_annotated_official_entry": 7
+   },
+   "band3": {
+    "rows": 973,
+    "expected": 973,
+    "ok": true,
+    "problems": [],
+    "unique_headwords": 966,
+    "repeated_headwords_within_band": {
+     "把": 2,
+     "背": 2,
+     "初": 2,
+     "调": 2,
+     "精神": 2,
+     "任": 2,
+     "为": 2
+    },
+    "rows_with_annotated_official_entry": 5
+   },
+   "band4": {
+    "rows": 1000,
+    "expected": 1000,
+    "ok": true,
+    "problems": [],
+    "unique_headwords": 995,
+    "repeated_headwords_within_band": {
+     "倒车": 2,
+     "划": 2,
+     "卷": 2,
+     "批": 2,
+     "挑": 2
+    },
+    "rows_with_annotated_official_entry": 0
+   },
+   "band5": {
+    "rows": 1071,
+    "expected": 1071,
+    "ok": true,
+    "problems": [],
+    "unique_headwords": 1067,
+    "repeated_headwords_within_band": {
+     "编辑": 2,
+     "品": 2,
+     "扇": 2,
+     "吐": 2
+    },
+    "rows_with_annotated_official_entry": 2
+   }
+  },
+  "problems": []
+ },
+ "dataset": "hsk5v3",
+ "bands": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "rows_total": 4316,
+ "expected_rows": 4316,
+ "unique_headwords": 4223,
+ "headwords_with_multiple_rows": {
+  "白": [
+   [
+    1,
+    "bái"
+   ],
+   [
+    3,
+    "bái"
+   ]
+  ],
+  "别": [
+   [
+    1,
+    "bié"
+   ],
+   [
+    4,
+    "bié"
+   ]
+  ],
+  "次": [
+   [
+    1,
+    "cì"
+   ],
+   [
+    4,
+    "cì"
+   ]
+  ],
+  "打": [
+   [
+    1,
+    "dǎ"
+   ],
+   [
+    4,
+    "dá"
+   ],
+   [
+    5,
+    "dǎ"
+   ]
+  ],
+  "地": [
+   [
+    1,
+    "de"
+   ],
+   [
+    1,
+    "dì"
+   ]
+  ],
+  "等": [
+   [
+    1,
+    "děng"
+   ],
+   [
+    2,
+    "děng"
+   ]
+  ],
+  "地方": [
+   [
+    1,
+    "dìfang"
+   ],
+   [
+    4,
+    "dìfāng"
+   ]
+  ],
+  "对": [
+   [
+    1,
+    "duì"
+   ],
+   [
+    2,
+    "duì"
+   ]
+  ],
+  "多": [
+   [
+    1,
+    "duō"
+   ],
+   [
+    2,
+    "duō"
+   ]
+  ],
+  "分": [
+   [
+    1,
+    "fēn"
+   ],
+   [
+    2,
+    "fēn"
+   ]
+  ],
+  "干": [
+   [
+    1,
+    "gān"
+   ],
+   [
+    1,
+    "gàn"
+   ]
+  ],
+  "关": [
+   [
+    1,
+    "guān"
+   ],
+   [
+    4,
+    "guān"
+   ]
+  ],
+  "过": [
+   [
+    1,
+    "guò"
+   ],
+   [
+    2,
+    "guo"
+   ]
+  ],
+  "还": [
+   [
+    1,
+    "hái"
+   ],
+   [
+    1,
+    "huán"
+   ]
+  ],
+  "好": [
+   [
+    1,
+    "hǎo"
+   ],
+   [
+    2,
+    "hǎo"
+   ],
+   [
+    4,
+    "hào"
+   ]
+  ],
+  "花": [
+   [
+    1,
+    "huā"
+   ],
+   [
+    2,
+    "huā"
+   ],
+   [
+    4,
+    "huā"
+   ]
+  ],
+  "回": [
+   [
+    1,
+    "huí"
+   ],
+   [
+    2,
+    "huí"
+   ]
+  ],
+  "会": [
+   [
+    1,
+    "huì"
+   ],
+   [
+    2,
+    "huì"
+   ]
+  ],
+  "家": [
+   [
+    1,
+    "jiā"
+   ],
+   [
+    2,
+    "jiā"
+   ]
+  ],
+  "叫": [
+   [
+    1,
+    "jiào"
+   ],
+   [
+    3,
+    "jiào"
+   ]
+  ],
+  "老": [
+   [
+    1,
+    "lǎo"
+   ],
+   [
+    2,
+    "lǎo"
+   ],
+   [
+    2,
+    "lǎo"
+   ]
+  ],
+  "了": [
+   [
+    1,
+    "le"
+   ],
+   [
+    3,
+    "liǎo"
+   ]
+  ],
+  "两": [
+   [
+    1,
+    "liǎng"
+   ],
+   [
+    2,
+    "liǎng"
+   ]
+  ],
+  "毛": [
+   [
+    1,
+    "máo"
+   ],
+   [
+    3,
+    "máo"
+   ]
+  ],
+  "哪": [
+   [
+    1,
+    "nǎ"
+   ],
+   [
+    4,
+    "na"
+   ]
+  ],
+  "那": [
+   [
+    1,
+    "nà"
+   ],
+   [
+    2,
+    "nà"
+   ]
+  ],
+  "下": [
+   [
+    1,
+    "xià"
+   ],
+   [
+    2,
+    "xià"
+   ]
+  ],
+  "小": [
+   [
+    1,
+    "xiǎo"
+   ],
+   [
+    2,
+    "xiǎo"
+   ]
+  ],
+  "行": [
+   [
+    1,
+    "xíng"
+   ],
+   [
+    3,
+    "háng"
+   ]
+  ],
+  "要": [
+   [
+    1,
+    "yào"
+   ],
+   [
+    4,
+    "yào"
+   ]
+  ],
+  "一会儿": [
+   [
+    1,
+    "yīhuìr"
+   ],
+   [
+    2,
+    "yīhuìr"
+   ]
+  ],
+  "一下儿": [
+   [
+    1,
+    "yīxiàr"
+   ],
+   [
+    5,
+    "yīxiàr"
+   ]
+  ],
+  "站": [
+   [
+    1,
+    "zhàn"
+   ],
+   [
+    2,
+    "zhàn"
+   ]
+  ],
+  "着": [
+   [
+    1,
+    "zhe"
+   ],
+   [
+    4,
+    "zháo"
+   ]
+  ],
+  "正": [
+   [
+    1,
+    "zhèng"
+   ],
+   [
+    3,
+    "zhèng"
+   ]
+  ],
+  "重": [
+   [
+    1,
+    "zhòng"
+   ],
+   [
+    3,
+    "chóng"
+   ]
+  ],
+  "啊": [
+   [
+    2,
+    "a"
+   ],
+   [
+    4,
+    "ā"
+   ]
+  ],
+  "背": [
+   [
+    2,
+    "bèi"
+   ],
+   [
+    3,
+    "bēi"
+   ],
+   [
+    3,
+    "bèi"
+   ]
+  ],
+  "才": [
+   [
+    2,
+    "cái"
+   ],
+   [
+    4,
+    "cái"
+   ]
+  ],
+  "长": [
+   [
+    2,
+    "cháng"
+   ],
+   [
+    2,
+    "zhǎng"
+   ]
+  ],
+  "称": [
+   [
+    2,
+    "chēng"
+   ],
+   [
+    5,
+    "chēng"
+   ]
+  ],
+  "出口": [
+   [
+    2,
+    "chūkǒu"
+   ],
+   [
+    4,
+    "chūkǒu"
+   ]
+  ],
+  "倒": [
+   [
+    2,
+    "dǎo"
+   ],
+   [
+    2,
+    "dào"
+   ]
+  ],
+  "得": [
+   [
+    2,
+    "dé"
+   ],
+   [
+    2,
+    "de"
+   ],
+   [
+    4,
+    "děi"
+   ]
+  ],
+  "封": [
+   [
+    2,
+    "fēng"
+   ],
+   [
+    5,
+    "fēng"
+   ]
+  ],
+  "过去": [
+   [
+    2,
+    "guòqù"
+   ],
+   [
+    3,
+    "guòqù"
+   ]
+  ],
+  "刻": [
+   [
+    2,
+    "kè"
+   ],
+   [
+    5,
+    "kè"
+   ]
+  ],
+  "米": [
+   [
+    2,
+    "mǐ"
+   ],
+   [
+    3,
+    "mǐ"
+   ]
+  ],
+  "面": [
+   [
+    2,
+    "miàn"
+   ],
+   [
+    2,
+    "miàn"
+   ]
+  ],
+  "怕": [
+   [
+    2,
+    "pà"
+   ],
+   [
+    3,
+    "pà"
+   ]
+  ],
+  "排": [
+   [
+    2,
+    "pái"
+   ],
+   [
+    3,
+    "pái"
+   ]
+  ],
+  "生": [
+   [
+    2,
+    "shēng"
+   ],
+   [
+    3,
+    "shēng"
+   ]
+  ],
+  "省": [
+   [
+    2,
+    "shěng"
+   ],
+   [
+    2,
+    "shěng"
+   ]
+  ],
+  "实在": [
+   [
+    2,
+    "shízài"
+   ],
+   [
+    2,
+    "shízai"
+   ]
+  ],
+  "挺": [
+   [
+    2,
+    "tǐng"
+   ],
+   [
+    4,
+    "tǐng"
+   ]
+  ],
+  "头": [
+   [
+    2,
+    "tóu"
+   ],
+   [
+    2,
+    "tou"
+   ],
+   [
+    3,
+    "tóu"
+   ]
+  ],
+  "为": [
+   [
+    2,
+    "wèi"
+   ],
+   [
+    3,
+    "wéi"
+   ],
+   [
+    3,
+    "wéi"
+   ]
+  ],
+  "喂": [
+   [
+    2,
+    "wèi"
+   ],
+   [
+    4,
+    "wèi"
+   ]
+  ],
+  "信": [
+   [
+    2,
+    "xìn"
+   ],
+   [
+    3,
+    "xìn"
+   ]
+  ],
+  "只": [
+   [
+    2,
+    "zhǐ"
+   ],
+   [
+    3,
+    "zhī"
+   ]
+  ],
+  "把": [
+   [
+    3,
+    "bǎ"
+   ],
+   [
+    3,
+    "bǎ"
+   ]
+  ],
+  "并": [
+   [
+    3,
+    "bìng"
+   ],
+   [
+    4,
+    "bìng"
+   ]
+  ],
+  "初": [
+   [
+    3,
+    "chū"
+   ],
+   [
+    3,
+    "chū"
+   ]
+  ],
+  "调": [
+   [
+    3,
+    "diào"
+   ],
+   [
+    3,
+    "tiáo"
+   ]
+  ],
+  "火": [
+   [
+    3,
+    "huǒ"
+   ],
+   [
+    4,
+    "huǒ"
+   ]
+  ],
+  "精神": [
+   [
+    3,
+    "jīngshén"
+   ],
+   [
+    3,
+    "jīngshen"
+   ]
+  ],
+  "空": [
+   [
+    3,
+    "kōng"
+   ],
+   [
+    4,
+    "kòng"
+   ]
+  ],
+  "牛": [
+   [
+    3,
+    "niú"
+   ],
+   [
+    5,
+    "niú"
+   ]
+  ],
+  "任": [
+   [
+    3,
+    "rèn"
+   ],
+   [
+    3,
+    "rèn"
+   ]
+  ],
+  "系": [
+   [
+    3,
+    "xì"
+   ],
+   [
+    4,
+    "jì"
+   ]
+  ],
+  "支": [
+   [
+    3,
+    "zhī"
+   ],
+   [
+    4,
+    "zhī"
+   ]
+  ],
+  "种": [
+   [
+    3,
+    "zhǒng"
+   ],
+   [
+    4,
+    "zhòng"
+   ]
+  ],
+  "倒车": [
+   [
+    4,
+    "dǎochē"
+   ],
+   [
+    4,
+    "dàochē"
+   ]
+  ],
+  "怪": [
+   [
+    4,
+    "guài"
+   ],
+   [
+    5,
+    "guài"
+   ]
+  ],
+  "划": [
+   [
+    4,
+    "huá"
+   ],
+   [
+    4,
+    "huà"
+   ]
+  ],
+  "卷": [
+   [
+    4,
+    "juǎn"
+   ],
+   [
+    4,
+    "juàn"
+   ]
+  ],
+  "落": [
+   [
+    4,
+    "luò"
+   ],
+   [
+    5,
+    "là"
+   ]
+  ],
+  "批": [
+   [
+    4,
+    "pī"
+   ],
+   [
+    4,
+    "pī"
+   ]
+  ],
+  "散": [
+   [
+    4,
+    "sàn"
+   ],
+   [
+    5,
+    "sǎn"
+   ]
+  ],
+  "挑": [
+   [
+    4,
+    "tiāo"
+   ],
+   [
+    4,
+    "tiǎo"
+   ]
+  ],
+  "应": [
+   [
+    4,
+    "yīng"
+   ],
+   [
+    5,
+    "yìng"
+   ]
+  ],
+  "编辑": [
+   [
+    5,
+    "biānjí"
+   ],
+   [
+    5,
+    "biānji"
+   ]
+  ],
+  "品": [
+   [
+    5,
+    "pǐn"
+   ],
+   [
+    5,
+    "pǐn"
+   ]
+  ],
+  "扇": [
+   [
+    5,
+    "shān"
+   ],
+   [
+    5,
+    "shàn"
+   ]
+  ],
+  "吐": [
+   [
+    5,
+    "tǔ"
+   ],
+   [
+    5,
+    "tù"
+   ]
+  ]
+ },
+ "rows_per_band": {
+  "1": 500,
+  "2": 772,
+  "3": 973,
+  "4": 1000,
+  "5": 1071
+ },
+ "entries_missing_thai": [],
+ "rows_without_pos": [],
+ "manual_review": [
+  {
+   "hanzi": "别",
+   "source_id": "hsk30-b4-0046",
+   "issue": "flagged uncertain by enrichment",
+   "note": "Band-4 row is the bound morpheme 别 (e.g. 告别, 分别, 差别); sense uncertain."
+  },
+  {
+   "hanzi": "次",
+   "source_id": "hsk30-b4-0124",
+   "issue": "flagged uncertain by enrichment",
+   "note": "Band-4 row likely adjective/bound sense 次 (second, inferior); classification tentative."
+  },
+  {
+   "hanzi": "分",
+   "source_id": "hsk30-b2-0164",
+   "issue": "flagged uncertain by enrichment",
+   "note": "Distinction between band-1 and band-2 rows is not given; band-1 treated as minute/divide, band-2 as score."
+  },
+  {
+   "hanzi": "干",
+   "source_id": "hsk30-b1-0111",
+   "issue": "traditional form differs",
+   "opencc": "幹",
+   "enrichment": "乾"
+  },
+  {
+   "hanzi": "好",
+   "source_id": "hsk30-b2-0214",
+   "issue": "flagged uncertain by enrichment",
+   "note": "Band-2 non-hào row sense inferred (OK / resultative 好, or intensifier 好+adj.)."
+  },
+  {
+   "hanzi": "老",
+   "source_id": "hsk30-b2-0339",
+   "issue": "flagged uncertain by enrichment",
+   "note": "band-2 row without note; interpreted as colloquial adverb 老 (always); could also be adjective sense"
+  },
+  {
+   "hanzi": "毛",
+   "source_id": "hsk30-b1-0231",
+   "issue": "flagged uncertain by enrichment",
+   "note": "band-1 row assumed to be the currency unit; band-3 assumed noun hair/fur"
+  },
+  {
+   "hanzi": "称",
+   "source_id": "hsk30-b5-0101",
+   "issue": "flagged uncertain by enrichment",
+   "note": "Band 5 sense of 称 not specified in the list; taken as 'to state/claim; to praise (称病, 声称, 称赞)'"
+  },
+  {
+   "hanzi": "面",
+   "source_id": "hsk30-b2-0378",
+   "issue": "traditional form differs",
+   "opencc": "面",
+   "enrichment": "麵"
+  },
+  {
+   "hanzi": "为",
+   "source_id": "hsk30-b3-0752",
+   "issue": "flagged uncertain by enrichment",
+   "note": "Two wéi rows in Band 3; this one interpreted as formal copula/equals sense."
+  },
+  {
+   "hanzi": "喂",
+   "source_id": "hsk30-b4-0760",
+   "issue": "traditional form differs",
+   "opencc": "喂",
+   "enrichment": "餵"
+  },
+  {
+   "hanzi": "只",
+   "source_id": "hsk30-b3-0905",
+   "issue": "traditional form differs",
+   "opencc": "只",
+   "enrichment": "隻"
+  },
+  {
+   "hanzi": "周",
+   "source_id": "hsk30-b2-0742",
+   "issue": "traditional form differs",
+   "opencc": "周",
+   "enrichment": "週"
+  },
+  {
+   "hanzi": "报道",
+   "source_id": "hsk30-b3-0026",
+   "issue": "traditional form differs",
+   "opencc": "報道",
+   "enrichment": "報導"
+  },
+  {
+   "hanzi": "公布",
+   "source_id": "hsk30-b3-0245",
+   "issue": "traditional form differs",
+   "opencc": "公佈",
+   "enrichment": "公布"
+  },
+  {
+   "hanzi": "火",
+   "source_id": "hsk30-b4-0340",
+   "issue": "flagged uncertain by enrichment",
+   "note": "band 4 sense inferred (anger / popular); official entry gives no note"
+  },
+  {
+   "hanzi": "尽量",
+   "source_id": "hsk30-b3-0372",
+   "issue": "traditional form differs",
+   "opencc": "儘量",
+   "enrichment": "盡量"
+  },
+  {
+   "hanzi": "念",
+   "source_id": "hsk30-b3-0514",
+   "issue": "traditional form differs",
+   "opencc": "念",
+   "enrichment": "唸"
+  },
+  {
+   "hanzi": "舞台",
+   "source_id": "hsk30-b3-0769",
+   "issue": "traditional form differs",
+   "opencc": "舞臺",
+   "enrichment": "舞台"
+  },
+  {
+   "hanzi": "系",
+   "source_id": "hsk30-b4-0364",
+   "issue": "traditional form differs",
+   "opencc": "系",
+   "enrichment": "係"
+  },
+  {
+   "hanzi": "支",
+   "source_id": "hsk30-b4-0952",
+   "issue": "flagged uncertain by enrichment",
+   "note": "HSK band-4 row for 支 zhī: assumed verb sense (prop up / pay out); band-3 row taken as measure word."
+  },
+  {
+   "hanzi": "钟",
+   "source_id": "hsk30-b3-0930",
+   "issue": "traditional form differs",
+   "opencc": "鍾",
+   "enrichment": "鐘"
+  },
+  {
+   "hanzi": "潮湿",
+   "source_id": "hsk30-b4-0081",
+   "issue": "traditional form differs",
+   "opencc": "潮溼",
+   "enrichment": "潮濕"
+  },
+  {
+   "hanzi": "冲",
+   "source_id": "hsk30-b4-0099",
+   "issue": "traditional form differs",
+   "opencc": "衝",
+   "enrichment": "沖"
+  },
+  {
+   "hanzi": "窗台",
+   "source_id": "hsk30-b4-0116",
+   "issue": "traditional form differs",
+   "opencc": "窗臺",
+   "enrichment": "窗台"
+  },
+  {
+   "hanzi": "怪",
+   "source_id": "hsk30-b5-0295",
+   "issue": "flagged uncertain by enrichment",
+   "note": "Lower band already lists 怪 (strange/blame/adverb 'rather'); exact Band 5 sense not specified in the row, chose 'to blame' as distinct usage."
+  },
+  {
+   "hanzi": "光盘",
+   "source_id": "hsk30-b4-0294",
+   "issue": "traditional form differs",
+   "opencc": "光盤",
+   "enrichment": "光碟"
+  },
+  {
+   "hanzi": "划",
+   "source_id": "hsk30-b4-0328",
+   "issue": "traditional form differs",
+   "opencc": "劃",
+   "enrichment": "划"
+  },
+  {
+   "hanzi": "结",
+   "source_id": "hsk30-b4-0402",
+   "issue": "flagged uncertain by enrichment",
+   "note": "เลือกความหมายหลักเป็น \"ออกผล/ผูก\" (jié); พบได้ทั้งใน 结果, 结婚"
+  },
+  {
+   "hanzi": "姐妹",
+   "source_id": "hsk30-b4-0405",
+   "issue": "traditional form differs",
+   "opencc": "姐妹",
+   "enrichment": "姊妹"
+  },
+  {
+   "hanzi": "卷",
+   "source_id": "hsk30-b4-0428",
+   "issue": "traditional form differs",
+   "opencc": "卷",
+   "enrichment": "捲"
+  },
+  {
+   "hanzi": "了解",
+   "source_id": "hsk30-b4-0482",
+   "issue": "traditional form differs",
+   "opencc": "瞭解",
+   "enrichment": "了解"
+  },
+  {
+   "hanzi": "落",
+   "source_id": "hsk30-b4-0500",
+   "issue": "flagged uncertain by enrichment",
+   "note": "ออกเสียง luò (ตก/หล่น) เป็นหลัก"
+  },
+  {
+   "hanzi": "秘密",
+   "source_id": "hsk30-b4-0512",
+   "issue": "traditional form differs",
+   "opencc": "秘密",
+   "enrichment": "祕密"
+  },
+  {
+   "hanzi": "秘书",
+   "source_id": "hsk30-b4-0513",
+   "issue": "traditional form differs",
+   "opencc": "秘書",
+   "enrichment": "祕書"
+  },
+  {
+   "hanzi": "批",
+   "source_id": "hsk30-b4-0555",
+   "issue": "flagged uncertain by enrichment",
+   "note": "แถว pī สองแถวเหมือนกัน แยกเป็น ลักษณนาม กับ กริยา \"อนุมัติ/วิจารณ์\"; ลำดับอาจสลับ"
+  },
+  {
+   "hanzi": "湿",
+   "source_id": "hsk30-b4-0640",
+   "issue": "traditional form differs",
+   "opencc": "溼",
+   "enrichment": "濕"
+  },
+  {
+   "hanzi": "数码",
+   "source_id": "hsk30-b4-0670",
+   "issue": "traditional form differs",
+   "opencc": "數碼",
+   "enrichment": "數位"
+  },
+  {
+   "hanzi": "松",
+   "source_id": "hsk30-b4-0683",
+   "issue": "traditional form differs",
+   "opencc": "松",
+   "enrichment": "鬆"
+  },
+  {
+   "hanzi": "塑料",
+   "source_id": "hsk30-b4-0685",
+   "issue": "traditional form differs",
+   "opencc": "塑料",
+   "enrichment": "塑膠"
+  },
+  {
+   "hanzi": "塑料袋",
+   "source_id": "hsk30-b4-0686",
+   "issue": "traditional form differs",
+   "opencc": "塑料袋",
+   "enrichment": "塑膠袋"
+  },
+  {
+   "hanzi": "网络",
+   "source_id": "hsk30-b4-0746",
+   "issue": "traditional form differs",
+   "opencc": "網絡",
+   "enrichment": "網路"
+  },
+  {
+   "hanzi": "吸烟",
+   "source_id": "hsk30-b4-0777",
+   "issue": "traditional form differs",
+   "opencc": "吸菸",
+   "enrichment": "吸煙"
+  },
+  {
+   "hanzi": "背包",
+   "source_id": "hsk30-b5-0018",
+   "issue": "traditional form differs",
+   "opencc": "揹包",
+   "enrichment": "背包"
+  },
+  {
+   "hanzi": "得了",
+   "source_id": "hsk30-b5-0190",
+   "issue": "flagged uncertain by enrichment",
+   "note": "得了 déle: informal interjection/'enough'; the other reading déliǎo ('can/able') is not this row."
+  },
+  {
+   "hanzi": "胡同儿",
+   "source_id": "hsk30-b5-0326",
+   "issue": "traditional form differs",
+   "opencc": "衚衕兒",
+   "enrichment": "胡同兒"
+  },
+  {
+   "hanzi": "签",
+   "source_id": "hsk30-b5-0579",
+   "issue": "traditional form differs",
+   "opencc": "籤",
+   "enrichment": "簽"
+  },
+  {
+   "hanzi": "软件",
+   "source_id": "hsk30-b5-0635",
+   "issue": "traditional form differs",
+   "opencc": "軟件",
+   "enrichment": "軟體"
+  },
+  {
+   "hanzi": "摄像机",
+   "source_id": "hsk30-b5-0662",
+   "issue": "traditional form differs",
+   "opencc": "攝像機",
+   "enrichment": "攝影機"
+  },
+  {
+   "hanzi": "污染",
+   "source_id": "hsk30-b5-0798",
+   "issue": "traditional form differs",
+   "opencc": "汙染",
+   "enrichment": "污染"
+  },
+  {
+   "hanzi": "污水",
+   "source_id": "hsk30-b5-0799",
+   "issue": "traditional form differs",
+   "opencc": "汙水",
+   "enrichment": "污水"
+  },
+  {
+   "hanzi": "硬件",
+   "source_id": "hsk30-b5-0910",
+   "issue": "traditional form differs",
+   "opencc": "硬件",
+   "enrichment": "硬體"
+  }
+ ]
+}
